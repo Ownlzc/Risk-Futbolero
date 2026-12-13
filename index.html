@@ -505,11 +505,15 @@ try{const s=JSON.parse(localStorage.getItem(EKEY)||'null');if(s&&s.map&&typeof s
 const saveB=()=>{try{localStorage.setItem(EKEY,JSON.stringify({t:bTime,map:BMAP}))}catch(e){}};
 const BAD={};
 /* Estado visible de los escudos (texto pequeño en el menú principal) */
-const BST={ok:0,total:[...new Set(Object.values(ESPN_LEAGUES).flat())].length,err:'',cache:false};
+const BST={cache:false};
 function updBadgeStatus(){
   const el=document.getElementById('bstat');if(!el)return;
   const n=ALL.filter(c=>badgeUrl(c)).length,fails=Object.keys(BAD).length;
-  el.textContent=`Escudos: ${n}/${ALL.length} (ligas OK: ${BST.cache?'caché':BST.ok}/${BST.total}, fallos img: ${fails})`+(BST.err?` · Error: ${BST.err}`:'');
+  const total=[...new Set(Object.values(ESPN_LEAGUES).flat())].length;
+  const ok=typeof LEAGUE_DATA==='object'?Object.keys(LEAGUE_DATA).length:0;
+  const errs=typeof LEAGUE_ERR==='object'?Object.entries(LEAGUE_ERR).slice(0,3).map(([l,m])=>l+': '+m).join(' · '):'';
+  const busy=typeof lqCurrent!=='undefined'&&lqCurrent?` · cargando ${lqCurrent}…`:'';
+  el.textContent=`Escudos: ${n}/${ALL.length} (ligas OK: ${BST.cache&&!ok?'caché':ok}/${total}, fallos img: ${fails})`+busy+(errs?` · Error: ${errs}`:'');
 }
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 const alias=s=>{const n=norm(s);return ESPN_ALIAS[n]||n};
@@ -553,34 +557,88 @@ function matchClub(c,pool,strict){
   }
   return bs>=(strict?10:5)?best:null;
 }
-let espnP=null;
-function loadEspn(force){
-  if(espnP)return espnP;
-  const fresh=bTime&&Date.now()-bTime<7*DAY&&Object.keys(BMAP).length>=Math.floor(ALL.length*.6);
-  if(fresh&&!force){if(!BST.ok&&!BST.err)BST.cache=true;updBadgeStatus();return Promise.resolve()}
-  const leagues=[...new Set(Object.values(ESPN_LEAGUES).flat())];
-  espnP=Promise.allSettled(leagues.map(l=>
-    fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${l}/teams?limit=100`)
-      .then(r=>{if(!r.ok)throw new Error('http '+r.status);return r.json()})
-      .then(j=>({l,teams:extractTeams(j)}))
-  )).then(res=>{
-    const byLeague={};let ok=0;const errs=[];
-    res.forEach((r,i)=>{if(r.status==='fulfilled'){byLeague[r.value.l]=r.value.teams;ok++}else errs.push(leagues[i]+': '+String((r.reason&&r.reason.message)||r.reason||'error').slice(0,60))});
-    BST.ok=ok;BST.total=leagues.length;BST.err=errs.slice(0,3).join(' · ');BST.cache=false;
-    if(!ok){updBadgeStatus();return}
-    const allPool=Object.values(byLeague).flat();
-    const map={...BMAP};
-    for(const c of ALL){
-      const pool=(ESPN_LEAGUES[c.k]||[]).flatMap(l=>byLeague[l]||[]);
-      /* Respaldo: si no aparece en su liga, se busca en todas las ligas descargadas (solo nombre exacto) */
-      const m=matchClub(c,pool)||matchClub(c,allPool,true);
-      if(m)map[c.code]=m.logo;
-    }
-    BMAP=map;bTime=Date.now();saveB();refreshBadges();updBadgeStatus();
-  }).catch(e=>{console.warn('ESPN',e);BST.err=String(e&&e.message||e).slice(0,80);updBadgeStatus()}).finally(()=>{espnP=null});
-  return espnP;
+/* Cola SECUENCIAL de ligas: 1 a la vez, 250 ms entre peticiones, hasta 3 reintentos (700 ms) */
+const LEAGUE_DATA={},LEAGUE_ERR={},LQ=[];
+let lqRunning=false,lqCurrent=null;
+const sleepMs=ms=>new Promise(r=>setTimeout(r,ms));
+const hasBadge=c=>!!BMAP[c.code];
+const missingIn=k=>ALL.filter(c=>c.k===k&&!hasBadge(c));
+const cacheComplete=()=>ALL.every(hasBadge);
+function leaguesFor(k){
+  const ls=ESPN_LEAGUES[k]||[];
+  /* bra.2 (y cualquier liga secundaria) solo si la principal ya se consultó y aún faltan clubes */
+  return ls.filter((l,i)=>i===0||(LEAGUE_DATA[ls[0]]&&missingIn(k).length));
 }
-function wantBadges(){loadEspn()}
+function enqueueLeague(l,front){
+  if(LEAGUE_DATA[l]||l===lqCurrent)return;
+  const i=LQ.indexOf(l);
+  if(i>=0){if(!front)return;LQ.splice(i,1)}
+  if(front)LQ.unshift(l);else LQ.push(l);
+}
+function enqueueMissing(countries,front){
+  const list=front?[...countries].reverse():countries;
+  for(const k of list)if(missingIn(k).length)for(const l of (front?[...leaguesFor(k)].reverse():leaguesFor(k)))enqueueLeague(l,front);
+  runLeagues();
+}
+async function fetchLeague(l){
+  let last;
+  for(let a=0;a<=3;a++){
+    if(a)await sleepMs(700);
+    try{
+      const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${l}/teams?limit=100`,{cache:'no-store'});
+      if(!r.ok)throw new Error('http '+r.status);
+      return extractTeams(await r.json());
+    }catch(e){last=e}
+  }
+  throw last;
+}
+function applyLeague(){
+  const allPool=Object.values(LEAGUE_DATA).flat();
+  let changed=false;
+  for(const c of ALL){
+    if(hasBadge(c))continue;
+    const pool=(ESPN_LEAGUES[c.k]||[]).flatMap(x=>LEAGUE_DATA[x]||[]);
+    /* Respaldo: si no aparece en su liga, se busca en todas las ligas ya descargadas (solo nombre exacto) */
+    const m=matchClub(c,pool)||matchClub(c,allPool,true);
+    if(m){BMAP[c.code]=m.logo;changed=true}
+  }
+  return changed;
+}
+async function runLeagues(){
+  if(lqRunning)return;
+  lqRunning=true;BST.cache=false;
+  try{
+    while(LQ.length){
+      const l=LQ.shift();
+      if(LEAGUE_DATA[l])continue;
+      lqCurrent=l;
+      try{
+        LEAGUE_DATA[l]=await fetchLeague(l);
+        delete LEAGUE_ERR[l];
+        applyLeague();
+        bTime=Date.now();saveB();refreshBadges();
+        /* Si después de bra.1 aún falta algún club brasileño, se consulta bra.2 */
+        for(const k in ESPN_LEAGUES){const ls=ESPN_LEAGUES[k];if(ls[0]===l&&ls.length>1&&missingIn(k).length)for(const x of ls.slice(1))enqueueLeague(x,true)}
+      }catch(e){
+        LEAGUE_ERR[l]=String((e&&e.message)||e||'error').slice(0,60);
+      }
+      lqCurrent=null;
+      updBadgeStatus();
+      if(LQ.length)await sleepMs(250);
+    }
+  }finally{lqRunning=false;lqCurrent=null;updBadgeStatus()}
+}
+function loadEspn(){
+  if(cacheComplete()){BST.cache=true;updBadgeStatus();return}
+  enqueueMissing(Object.keys(ESPN_LEAGUES),false);
+}
+/* Al abrir un país: si tiene clubes sin escudo, su liga pasa al frente de la cola (reintenta aunque haya fallado antes) */
+function wantBadges(codes,front){
+  const ks=[...new Set((codes||[]).map(code=>{const c=ALL.find(x=>x.code===code);return c&&!hasBadge(c)?c.k:null}).filter(Boolean))];
+  if(!ks.length){updBadgeStatus();return}
+  for(const k of ks)for(const l of leaguesFor(k))delete LEAGUE_ERR[l];
+  enqueueMissing(ks,!!front);
+}
 loadEspn();
 
 /* ===== Estado del juego (motor compartido) ===== */
