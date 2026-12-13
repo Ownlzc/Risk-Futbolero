@@ -1,0 +1,908 @@
+{
+  "id": "es",
+  "name": "LaLiga",
+  "type": "league",
+  "mapKey": "es",
+  "clubs": [
+    {
+      "k": "es",
+      "name": "Real Madrid",
+      "city": "Madrid",
+      "pts": 3,
+      "col": [
+        "#FFFFFF",
+        "#FEBE10"
+      ],
+      "pat": "s",
+      "code": "RMA",
+      "espnId": 86,
+      "lat": 40.4531,
+      "lon": -3.6883,
+      "qs": [
+        [
+          "¿Cuántas Copas de Europa / Champions League tiene el Real Madrid?",
+          "15",
+          "14",
+          "13",
+          "16"
+        ],
+        [
+          "¿Cuántas Copas de Europa seguidas ganó el Madrid entre 1956 y 1960?",
+          "5",
+          "4",
+          "3",
+          "6"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico del Real Madrid?",
+          "Cristiano Ronaldo",
+          "Raúl González",
+          "Alfredo Di Stéfano",
+          "Karim Benzema"
+        ],
+        [
+          "¿Cómo se llama el estadio del Real Madrid?",
+          "Santiago Bernabéu",
+          "Metropolitano",
+          "Vicente Calderón",
+          "Mestalla"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "FC Barcelona",
+      "city": "Barcelona",
+      "pts": 3,
+      "col": [
+        "#A50044",
+        "#004D98"
+      ],
+      "pat": "v",
+      "code": "BAR",
+      "espnId": 83,
+      "lat": 41.3809,
+      "lon": 2.1228,
+      "qs": [
+        [
+          "¿Cuántos títulos de LaLiga tiene el Barcelona tras ganar la 2025-26?",
+          "29",
+          "28",
+          "27",
+          "30"
+        ],
+        [
+          "¿Contra quién ganó el Barça su primera Copa de Europa en Wembley 1992?",
+          "Sampdoria",
+          "Benfica",
+          "Steaua Bucarest",
+          "Marsella"
+        ],
+        [
+          "¿Qué técnico ganó LaLiga 2024-25 y 2025-26 con el Barcelona?",
+          "Hansi Flick",
+          "Xavi Hernández",
+          "Ernesto Valverde",
+          "Luis Enrique"
+        ],
+        [
+          "¿Cómo se llama la famosa cantera del Barcelona?",
+          "La Masia",
+          "La Fábrica",
+          "Lezama",
+          "Zubieta"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Atlético de Madrid",
+      "city": "Madrid",
+      "pts": 3,
+      "col": [
+        "#CB3524",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "ATM",
+      "espnId": 1068,
+      "lat": 40.4362,
+      "lon": -3.5995,
+      "qs": [
+        [
+          "¿Cuántas finales de Copa de Europa / Champions ha perdido el Atlético?",
+          "3",
+          "2",
+          "1",
+          "4"
+        ],
+        [
+          "¿Desde qué año dirige Diego Simeone al Atlético?",
+          "2011",
+          "2009",
+          "2013",
+          "2014"
+        ],
+        [
+          "¿Cuántos títulos de LaLiga tiene el Atlético de Madrid?",
+          "11",
+          "10",
+          "9",
+          "12"
+        ],
+        [
+          "¿Cuál es el apodo tradicional del Atlético?",
+          "Colchoneros",
+          "Merengues",
+          "Periquitos",
+          "Che"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Athletic Club",
+      "city": "Bilbao",
+      "pts": 2,
+      "col": [
+        "#EE2523",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "ATH",
+      "espnId": 93,
+      "lat": 43.2641,
+      "lon": -2.9494,
+      "qs": [
+        [
+          "¿Qué filosofía distingue al Athletic Club?",
+          "Solo juegan futbolistas vascos o formados en la región",
+          "Solo juegan canteranos propios",
+          "Solo juegan españoles",
+          "No ficha extranjeros fuera de Europa"
+        ],
+        [
+          "¿Cómo apodan a San Mamés?",
+          "La Catedral",
+          "El Templo",
+          "La Bombonera",
+          "El Coliseum"
+        ],
+        [
+          "¿Contra quién ganó el Athletic la Copa del Rey 2024, cortando 40 años sin títulos?",
+          "Mallorca",
+          "Barcelona",
+          "Real Sociedad",
+          "Sevilla"
+        ],
+        [
+          "¿Cuántos títulos de LaLiga tiene el Athletic?",
+          "8",
+          "6",
+          "10",
+          "5"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Sevilla",
+      "city": "Sevilla",
+      "pts": 2,
+      "col": [
+        "#FFFFFF",
+        "#D81E05"
+      ],
+      "pat": "s",
+      "code": "SEV",
+      "espnId": 243,
+      "lat": 37.384,
+      "lon": -5.9705,
+      "qs": [
+        [
+          "¿Cuántas Copas UEFA / Europa League tiene el Sevilla?",
+          "7",
+          "6",
+          "5",
+          "8"
+        ],
+        [
+          "¿Cómo se llama el estadio del Sevilla?",
+          "Ramón Sánchez-Pizjuán",
+          "Benito Villamarín",
+          "La Cartuja",
+          "Nuevo Colombino"
+        ],
+        [
+          "¿En qué año ganó el Sevilla su única LaLiga?",
+          "1946",
+          "1935",
+          "1957",
+          "2007"
+        ],
+        [
+          "¿Contra qué club juega el Sevilla el gran derbi de la ciudad?",
+          "Real Betis",
+          "Cádiz",
+          "Málaga",
+          "Granada"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Valencia",
+      "city": "Valencia",
+      "pts": 2,
+      "col": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "pat": "s",
+      "code": "VAL",
+      "espnId": 94,
+      "lat": 39.4746,
+      "lon": -0.3583,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio del Valencia?",
+          "Mestalla",
+          "Ciutat de València",
+          "La Cerámica",
+          "Riazor"
+        ],
+        [
+          "¿Cuántas finales de Champions jugó el Valencia en 2000 y 2001?",
+          "2",
+          "1",
+          "3",
+          "0"
+        ],
+        [
+          "¿Qué técnico ganó LaLiga 2001-02 y 2003-04 con el Valencia?",
+          "Rafa Benítez",
+          "Héctor Cúper",
+          "Claudio Ranieri",
+          "Quique Sánchez Flores"
+        ],
+        [
+          "¿Qué animal aparece en el escudo del Valencia?",
+          "Murciélago",
+          "León",
+          "Águila",
+          "Toro"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Real Sociedad",
+      "city": "San Sebastián",
+      "pts": 2,
+      "col": [
+        "#0067B1",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "RSO",
+      "espnId": 89,
+      "lat": 43.3014,
+      "lon": -1.9736,
+      "qs": [
+        [
+          "¿En qué años ganó la Real Sociedad sus dos ligas?",
+          "1981 y 1982",
+          "1980 y 1981",
+          "1982 y 1983",
+          "1979 y 1980"
+        ],
+        [
+          "¿Contra quién ganó la Real Sociedad la final de Copa del Rey 2020 (jugada en 2021)?",
+          "Athletic Club",
+          "Barcelona",
+          "Valencia",
+          "Mallorca"
+        ],
+        [
+          "¿Cómo se llama la cantera de la Real Sociedad?",
+          "Zubieta",
+          "Lezama",
+          "La Masia",
+          "Paterna"
+        ],
+        [
+          "¿Qué estadio de San Sebastián es hoy el Reale Arena?",
+          "Anoeta",
+          "Atotxa",
+          "Ipurua",
+          "Mendizorroza"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Real Betis",
+      "city": "Sevilla",
+      "pts": 2,
+      "col": [
+        "#00954C",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "BET",
+      "espnId": 244,
+      "lat": 37.3565,
+      "lon": -5.9817,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio del Betis?",
+          "Benito Villamarín",
+          "Ramón Sánchez-Pizjuán",
+          "Nuevo Los Cármenes",
+          "La Rosaleda"
+        ],
+        [
+          "¿En qué año ganó el Betis su única LaLiga?",
+          "1935",
+          "1946",
+          "1950",
+          "1977"
+        ],
+        [
+          "¿Contra quién ganó el Betis la Copa del Rey 2022?",
+          "Valencia",
+          "Osasuna",
+          "Athletic",
+          "Real Madrid"
+        ],
+        [
+          "¿Contra quién perdió el Betis la final de la Conference League 2025?",
+          "Chelsea",
+          "Fiorentina",
+          "Olympiacos",
+          "West Ham"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Villarreal",
+      "city": "Villarreal",
+      "pts": 2,
+      "col": [
+        "#FFE667",
+        "#005187"
+      ],
+      "pat": "s",
+      "code": "VIL",
+      "espnId": 102,
+      "lat": 39.9441,
+      "lon": -0.1036,
+      "qs": [
+        [
+          "¿Cuál es el apodo del Villarreal?",
+          "Submarino Amarillo",
+          "Los Che",
+          "Los Periquitos",
+          "Los Granotas"
+        ],
+        [
+          "¿Contra quién ganó el Villarreal la Europa League 2021?",
+          "Manchester United",
+          "Arsenal",
+          "Liverpool",
+          "Roma"
+        ],
+        [
+          "¿Cómo se llama el estadio del Villarreal?",
+          "Estadio de la Cerámica",
+          "Ciutat de València",
+          "El Madrigal Nuevo",
+          "Mestalla"
+        ],
+        [
+          "¿En qué año llegó el Villarreal a su primera semifinal de Champions?",
+          "2006",
+          "2004",
+          "2008",
+          "2011"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Deportivo de La Coruña",
+      "city": "A Coruña",
+      "pts": 2,
+      "col": [
+        "#0066B3",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "DEP",
+      "espnId": 90,
+      "lat": 43.3687,
+      "lon": -8.4174,
+      "qs": [
+        [
+          "¿En qué temporada ganó el Deportivo su única LaLiga?",
+          "1999-2000",
+          "2001-02",
+          "1993-94",
+          "2003-04"
+        ],
+        [
+          "¿Cómo se conoce la final de Copa 2002 que el Depor ganó al Madrid en el Bernabéu en su centenario?",
+          "El Centenariazo",
+          "El Maracanazo",
+          "El Bernabeuazo",
+          "La Final del Siglo"
+        ],
+        [
+          "¿Cómo se llama el estadio del Deportivo?",
+          "Riazor",
+          "Balaídos",
+          "El Sardinero",
+          "Anoeta"
+        ],
+        [
+          "¿Cómo se conoció al gran Deportivo de finales de los 90 y principios de 2000?",
+          "Super Depor",
+          "Depor Galáctico",
+          "La Máquina Gallega",
+          "El Depor de Oro"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Celta de Vigo",
+      "city": "Vigo",
+      "pts": 1,
+      "col": [
+        "#8AC3EE",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "CEL",
+      "espnId": 85,
+      "lat": 42.2118,
+      "lon": -8.7397,
+      "qs": [
+        [
+          "¿Quién es el máximo goleador histórico del Celta?",
+          "Iago Aspas",
+          "Hermidita",
+          "Vlado Gudelj",
+          "Nolito"
+        ],
+        [
+          "¿Cómo se llama el estadio del Celta?",
+          "Balaídos",
+          "Riazor",
+          "El Molinón",
+          "Anduva"
+        ],
+        [
+          "¿Contra quién perdió el Celta la semifinal de Europa League 2017?",
+          "Manchester United",
+          "Ajax",
+          "Lyon",
+          "Sevilla"
+        ],
+        [
+          "¿Cuál es el apodo del Celta?",
+          "Celestes",
+          "Granotas",
+          "Babazorros",
+          "Azulones"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Espanyol",
+      "city": "Cornellà de Llobregat",
+      "pts": 1,
+      "col": [
+        "#007FC8",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "ESP",
+      "espnId": 88,
+      "lat": 41.3479,
+      "lon": 2.0757,
+      "qs": [
+        [
+          "¿Quién es el máximo goleador histórico del Espanyol?",
+          "Raúl Tamudo",
+          "Iván de la Peña",
+          "Ferran Corominas",
+          "Pochettino"
+        ],
+        [
+          "¿Cuál es el apodo del Espanyol?",
+          "Periquitos",
+          "Colchoneros",
+          "Granotas",
+          "Rojillos"
+        ],
+        [
+          "¿Contra quién perdió el Espanyol la final de la Copa UEFA 2007?",
+          "Sevilla",
+          "Bayer Leverkusen",
+          "Werder Bremen",
+          "Middlesbrough"
+        ],
+        [
+          "¿Cuántas finales de Copa UEFA ha perdido el Espanyol?",
+          "2",
+          "1",
+          "3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Osasuna",
+      "city": "Pamplona",
+      "pts": 1,
+      "col": [
+        "#D91A21",
+        "#0A346F"
+      ],
+      "pat": "s",
+      "code": "OSA",
+      "espnId": 97,
+      "lat": 42.7967,
+      "lon": -1.6369,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio de Osasuna?",
+          "El Sadar",
+          "El Alcoraz",
+          "Mendizorroza",
+          "Ipurua"
+        ],
+        [
+          "¿Contra quién perdió Osasuna la final de la Copa del Rey 2023?",
+          "Real Madrid",
+          "Barcelona",
+          "Athletic",
+          "Valencia"
+        ],
+        [
+          "¿Cuál es el apodo de Osasuna?",
+          "Rojillos",
+          "Babazorros",
+          "Azulones",
+          "Franjiverdes"
+        ],
+        [
+          "¿En qué ciudad juega Osasuna?",
+          "Pamplona",
+          "Logroño",
+          "Vitoria",
+          "Huesca"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Getafe",
+      "city": "Getafe",
+      "pts": 1,
+      "col": [
+        "#005999",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "GET",
+      "espnId": 2922,
+      "lat": 40.3257,
+      "lon": -3.7144,
+      "qs": [
+        [
+          "¿Cuál es el apodo del Getafe?",
+          "Azulones",
+          "Colchoneros",
+          "Pepineros",
+          "Franjirrojos"
+        ],
+        [
+          "¿Cómo se llama el estadio del Getafe?",
+          "Coliseum",
+          "Butarque",
+          "Vallecas",
+          "Carlos Tartiere"
+        ],
+        [
+          "¿En qué años perdió el Getafe dos finales seguidas de Copa del Rey?",
+          "2007 y 2008",
+          "2008 y 2009",
+          "2005 y 2006",
+          "2010 y 2011"
+        ],
+        [
+          "¿Qué técnico es el más identificado con el Getafe moderno, conocido por su estilo intenso?",
+          "José Bordalás",
+          "Bernd Schuster",
+          "Michael Laudrup",
+          "Quique Sánchez Flores"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Rayo Vallecano",
+      "city": "Madrid",
+      "pts": 1,
+      "col": [
+        "#FFFFFF",
+        "#E53027"
+      ],
+      "pat": "d",
+      "code": "RAY",
+      "espnId": 101,
+      "lat": 40.3918,
+      "lon": -3.6588,
+      "qs": [
+        [
+          "¿Qué distingue la camiseta del Rayo Vallecano?",
+          "Una franja roja diagonal",
+          "Rayas verticales rojas",
+          "Una banda horizontal roja",
+          "Cuadros rojos"
+        ],
+        [
+          "¿En qué barrio madrileño juega el Rayo?",
+          "Vallecas",
+          "Carabanchel",
+          "Chamartín",
+          "Usera"
+        ],
+        [
+          "¿Cuál es el apodo del Rayo?",
+          "Franjirrojos",
+          "Azulones",
+          "Pepineros",
+          "Colchoneros"
+        ],
+        [
+          "¿Qué delantero del Rayo figuraba entre los máximos goleadores al arranque de LaLiga 2026-27?",
+          "Sergio Camello",
+          "Radamel Falcao",
+          "Raúl de Tomás",
+          "Álvaro García"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Deportivo Alavés",
+      "city": "Vitoria-Gasteiz",
+      "pts": 1,
+      "col": [
+        "#0761AF",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "ALA",
+      "espnId": 96,
+      "lat": 42.8372,
+      "lon": -2.688,
+      "qs": [
+        [
+          "¿Contra quién perdió el Alavés la final de la Copa UEFA 2001 (5-4)?",
+          "Liverpool",
+          "Arsenal",
+          "Galatasaray",
+          "Feyenoord"
+        ],
+        [
+          "¿Cómo se llama el estadio del Alavés?",
+          "Mendizorroza",
+          "Ipurua",
+          "El Sadar",
+          "Anoeta"
+        ],
+        [
+          "¿Cuál es el apodo del Alavés?",
+          "Babazorros",
+          "Granotas",
+          "Pericos",
+          "Txuri-urdin"
+        ],
+        [
+          "¿Cómo se decidió la final de la UEFA 2001 del Alavés?",
+          "Gol de oro en la prórroga",
+          "Penaltis",
+          "Gol en el minuto 90",
+          "Partido de desempate"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Elche",
+      "city": "Elche",
+      "pts": 1,
+      "col": [
+        "#FFFFFF",
+        "#05642C"
+      ],
+      "pat": "b",
+      "code": "ELC",
+      "espnId": 3751,
+      "lat": 38.2672,
+      "lon": -0.6634,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio del Elche?",
+          "Martínez Valero",
+          "Rico Pérez",
+          "La Rosaleda",
+          "Nuevo Vivero"
+        ],
+        [
+          "¿Qué torneo internacional se jugó en el Martínez Valero en 1982?",
+          "El Mundial",
+          "La Eurocopa",
+          "Los Juegos Olímpicos",
+          "La Copa América"
+        ],
+        [
+          "¿Cuál es el apodo del Elche?",
+          "Franjiverdes",
+          "Granotas",
+          "Babazorros",
+          "Periquitos"
+        ],
+        [
+          "¿En qué año volvió el Elche a Primera junto al Levante?",
+          "2025",
+          "2023",
+          "2024",
+          "2026"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Levante",
+      "city": "Valencia",
+      "pts": 1,
+      "col": [
+        "#003E7E",
+        "#A50044"
+      ],
+      "pat": "v",
+      "code": "LEV",
+      "espnId": 1538,
+      "lat": 39.495,
+      "lon": -0.3644,
+      "qs": [
+        [
+          "¿Cuál es el apodo del Levante?",
+          "Granotas",
+          "Ches",
+          "Periquitos",
+          "Pepineros"
+        ],
+        [
+          "¿Cómo se llama el estadio del Levante?",
+          "Ciutat de València",
+          "Mestalla",
+          "La Cerámica",
+          "Nuevo Colombino"
+        ],
+        [
+          "¿Con qué club disputa el Levante el derbi de la ciudad?",
+          "Valencia",
+          "Villarreal",
+          "Elche",
+          "Hércules"
+        ],
+        [
+          "¿En qué año volvió el Levante a Primera División?",
+          "2025",
+          "2023",
+          "2024",
+          "2026"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Málaga",
+      "city": "Málaga",
+      "pts": 1,
+      "col": [
+        "#0069B4",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "MAL",
+      "espnId": 99,
+      "lat": 36.7343,
+      "lon": -4.4264,
+      "qs": [
+        [
+          "¿A quién venció el Málaga en la final del play-off de ascenso 2026?",
+          "Almería",
+          "Granada",
+          "Cádiz",
+          "Sporting"
+        ],
+        [
+          "¿Cómo se llama el estadio del Málaga?",
+          "La Rosaleda",
+          "Nuevo Colombino",
+          "Carlos Belmonte",
+          "El Sardinero"
+        ],
+        [
+          "¿Contra quién cayó el Málaga en los cuartos de la Champions 2012-13?",
+          "Borussia Dortmund",
+          "Bayern Múnich",
+          "Juventus",
+          "Real Madrid"
+        ],
+        [
+          "¿Cuántos años estuvo el Málaga fuera de Primera antes de volver en 2026?",
+          "8",
+          "6",
+          "10",
+          "5"
+        ]
+      ]
+    },
+    {
+      "k": "es",
+      "name": "Racing de Santander",
+      "city": "Santander",
+      "pts": 1,
+      "col": [
+        "#FFFFFF",
+        "#00953B"
+      ],
+      "pat": "s",
+      "code": "RAC",
+      "espnId": 87,
+      "lat": 43.4762,
+      "lon": -3.7934,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio del Racing?",
+          "El Sardinero",
+          "El Molinón",
+          "Riazor",
+          "Anduva"
+        ],
+        [
+          "¿En qué temporada jugó el Racing por primera vez en Europa (Copa UEFA)?",
+          "2008-09",
+          "2005-06",
+          "2010-11",
+          "2002-03"
+        ],
+        [
+          "¿Qué delantero del Racing figuraba entre los máximos goleadores al arranque de LaLiga 2026-27?",
+          "Yassir Zabiri",
+          "Pedro Munitis",
+          "Nikola Žigić",
+          "Íñigo Vicente"
+        ],
+        [
+          "¿Cuál es el apodo del Racing?",
+          "Verdiblancos",
+          "Rojillos",
+          "Celestes",
+          "Azulones"
+        ]
+      ]
+    }
+  ]
+}
