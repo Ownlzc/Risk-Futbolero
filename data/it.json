@@ -1,0 +1,908 @@
+{
+  "id": "it",
+  "name": "Serie A",
+  "type": "league",
+  "mapKey": "it",
+  "clubs": [
+    {
+      "k": "it",
+      "name": "Juventus",
+      "city": "Turín",
+      "pts": 3,
+      "col": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "JUV",
+      "espnId": 111,
+      "lat": 45.1096,
+      "lon": 7.6413,
+      "qs": [
+        [
+          "¿Cuántos Scudetti tiene la Juventus?",
+          "36",
+          "34",
+          "38",
+          "32"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico de la Juventus?",
+          "Alessandro Del Piero",
+          "Giampiero Boniperti",
+          "Roberto Baggio",
+          "Cristiano Ronaldo"
+        ],
+        [
+          "¿Cuántos Scudetti consecutivos ganó la Juve entre 2012 y 2020?",
+          "9",
+          "8",
+          "7",
+          "10"
+        ],
+        [
+          "¿A qué categoría fue enviada la Juve tras el caso Calciopoli en 2006?",
+          "Serie B",
+          "Serie C",
+          "Se le quitó la licencia",
+          "Se quedó en Serie A con -30"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Inter",
+      "city": "Milán",
+      "pts": 3,
+      "col": [
+        "#010E80",
+        "#000000"
+      ],
+      "pat": "v",
+      "code": "INT",
+      "espnId": 110,
+      "lat": 45.4781,
+      "lon": 9.124,
+      "qs": [
+        [
+          "¿Cuántos Scudetti tiene el Inter tras ganar la Serie A 2025-26?",
+          "21",
+          "20",
+          "19",
+          "22"
+        ],
+        [
+          "¿Qué técnico rumano hizo campeón al Inter en 2025-26?",
+          "Cristian Chivu",
+          "Mircea Lucescu",
+          "Gheorghe Hagi",
+          "Dan Petrescu"
+        ],
+        [
+          "¿Con qué técnico ganó el Inter el triplete de 2010?",
+          "José Mourinho",
+          "Roberto Mancini",
+          "Rafa Benítez",
+          "Simone Inzaghi"
+        ],
+        [
+          "¿Qué goleador histórico del Inter superó Lautaro Martínez en 2025-26?",
+          "Alessandro Altobelli",
+          "Giuseppe Meazza",
+          "Bobo Vieri",
+          "Mauro Icardi"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "AC Milan",
+      "city": "Milán",
+      "pts": 3,
+      "col": [
+        "#FB090B",
+        "#000000"
+      ],
+      "pat": "v",
+      "code": "MIL",
+      "espnId": 103,
+      "lat": 45.4781,
+      "lon": 9.124,
+      "qs": [
+        [
+          "¿Cuántas Copas de Europa / Champions League tiene el Milan?",
+          "7",
+          "6",
+          "5",
+          "8"
+        ],
+        [
+          "¿Cuántos Scudetti tiene el Milan?",
+          "19",
+          "18",
+          "17",
+          "20"
+        ],
+        [
+          "¿Cómo se llama el derbi entre Milan e Inter?",
+          "Derby della Madonnina",
+          "Derby della Mole",
+          "Derby della Lanterna",
+          "Derby d'Italia"
+        ],
+        [
+          "¿Qué defensor jugó toda su carrera (25 años) en el Milan?",
+          "Paolo Maldini",
+          "Franco Baresi",
+          "Alessandro Nesta",
+          "Billy Costacurta"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Napoli",
+      "city": "Nápoles",
+      "pts": 3,
+      "col": [
+        "#12A0D7",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "NAP",
+      "espnId": 114,
+      "lat": 40.828,
+      "lon": 14.193,
+      "qs": [
+        [
+          "¿Cuántos Scudetti tiene el Napoli?",
+          "4",
+          "3",
+          "5",
+          "2"
+        ],
+        [
+          "¿Qué nombre lleva hoy el estadio del Napoli?",
+          "Diego Armando Maradona",
+          "San Paolo",
+          "Arechi",
+          "Partenio"
+        ],
+        [
+          "¿Qué técnico ganó el Scudetto 2024-25 con el Napoli?",
+          "Antonio Conte",
+          "Luciano Spalletti",
+          "Maurizio Sarri",
+          "Rafa Benítez"
+        ],
+        [
+          "¿Qué técnico llegó al Napoli para la temporada 2026-27?",
+          "Massimiliano Allegri",
+          "Antonio Conte",
+          "Gian Piero Gasperini",
+          "Stefano Pioli"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "AS Roma",
+      "city": "Roma",
+      "pts": 3,
+      "col": [
+        "#8E1F2F",
+        "#F0BC42"
+      ],
+      "pat": "s",
+      "code": "ROM",
+      "espnId": 104,
+      "lat": 41.9339,
+      "lon": 12.4547,
+      "qs": [
+        [
+          "¿Qué capitán es el máximo goleador e ídolo histórico de la Roma?",
+          "Francesco Totti",
+          "Daniele De Rossi",
+          "Roberto Pruzzo",
+          "Gabriel Batistuta"
+        ],
+        [
+          "¿Qué título europeo ganó la Roma en 2022 con Mourinho?",
+          "Conference League",
+          "Europa League",
+          "Recopa",
+          "Supercopa"
+        ],
+        [
+          "¿Cuántos Scudetti tiene la Roma?",
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        [
+          "¿Cómo se llama el derbi entre Roma y Lazio?",
+          "Derby della Capitale",
+          "Derby del Sole",
+          "Derby della Lanterna",
+          "Derby d'Italia"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Lazio",
+      "city": "Roma",
+      "pts": 2,
+      "col": [
+        "#87D8F7",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "LAZ",
+      "espnId": 112,
+      "lat": 41.9339,
+      "lon": 12.4547,
+      "qs": [
+        [
+          "¿Cuántos Scudetti tiene la Lazio?",
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        [
+          "¿En qué año ganó la Lazio su último Scudetto?",
+          "2000",
+          "1974",
+          "2001",
+          "1999"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico de la Lazio?",
+          "Ciro Immobile",
+          "Silvio Piola",
+          "Giorgio Chinaglia",
+          "Giuseppe Signori"
+        ],
+        [
+          "¿Qué técnico llegó a la Lazio en junio de 2026 tras la salida de Sarri?",
+          "Gennaro Gattuso",
+          "Simone Inzaghi",
+          "Igor Tudor",
+          "Marco Baroni"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Atalanta",
+      "city": "Bérgamo",
+      "pts": 2,
+      "col": [
+        "#1E71B8",
+        "#000000"
+      ],
+      "pat": "v",
+      "code": "ATA",
+      "espnId": 105,
+      "lat": 45.7089,
+      "lon": 9.6806,
+      "qs": [
+        [
+          "¿Contra quién ganó la Atalanta la Europa League 2024?",
+          "Bayer Leverkusen",
+          "Roma",
+          "Marsella",
+          "Liverpool"
+        ],
+        [
+          "¿Quién marcó un hat-trick en la final de la Europa League 2024?",
+          "Ademola Lookman",
+          "Gianluca Scamacca",
+          "Charles De Ketelaere",
+          "Teun Koopmeiners"
+        ],
+        [
+          "¿Cuál es el apodo de la Atalanta?",
+          "La Dea",
+          "La Vecchia Signora",
+          "I Grifoni",
+          "I Ciociari"
+        ],
+        [
+          "¿Qué técnico llevó a la Atalanta a la Champions y a la Europa League (2016-2025)?",
+          "Gian Piero Gasperini",
+          "Stefano Colantuono",
+          "Edy Reja",
+          "Thiago Motta"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Fiorentina",
+      "city": "Florencia",
+      "pts": 2,
+      "col": [
+        "#482E92",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "FIO",
+      "espnId": 109,
+      "lat": 43.7808,
+      "lon": 11.2822,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio de la Fiorentina?",
+          "Artemio Franchi",
+          "Olimpico",
+          "Luigi Ferraris",
+          "Ennio Tardini"
+        ],
+        [
+          "¿Qué goleador argentino es ídolo histórico de la Fiorentina?",
+          "Gabriel Batistuta",
+          "Hernán Crespo",
+          "Ariel Ortega",
+          "Abel Balbo"
+        ],
+        [
+          "¿Cuántas finales seguidas de Conference League perdió la Fiorentina (2023 y 2024)?",
+          "2",
+          "1",
+          "3",
+          "0"
+        ],
+        [
+          "¿Cuántos Scudetti tiene la Fiorentina?",
+          "2",
+          "1",
+          "3",
+          "4"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Torino",
+      "city": "Turín",
+      "pts": 2,
+      "col": [
+        "#8A1E03",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "TOR",
+      "espnId": 239,
+      "lat": 45.0418,
+      "lon": 7.65,
+      "qs": [
+        [
+          "¿Cómo se conoció al legendario equipo del Torino de los años 40?",
+          "Il Grande Torino",
+          "La Vecchia Signora",
+          "Il Toro d'Oro",
+          "La Granata"
+        ],
+        [
+          "¿En qué colina se estrelló en 1949 el avión del Grande Torino?",
+          "Superga",
+          "Monte Bianco",
+          "Collina d'Oro",
+          "San Siro"
+        ],
+        [
+          "¿En qué año ganó el Torino su último Scudetto?",
+          "1976",
+          "1949",
+          "1986",
+          "1965"
+        ],
+        [
+          "¿Cómo se llama el derbi entre Torino y Juventus?",
+          "Derby della Mole",
+          "Derby della Madonnina",
+          "Derby della Lanterna",
+          "Derby del Piemonte"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Bologna",
+      "city": "Bolonia",
+      "pts": 2,
+      "col": [
+        "#1A2F48",
+        "#A21C26"
+      ],
+      "pat": "v",
+      "code": "BOL",
+      "espnId": 107,
+      "lat": 44.4924,
+      "lon": 11.3096,
+      "qs": [
+        [
+          "¿Contra quién ganó el Bologna la Coppa Italia 2025?",
+          "Milan",
+          "Inter",
+          "Juventus",
+          "Atalanta"
+        ],
+        [
+          "¿Cómo se llama el estadio del Bologna?",
+          "Renato Dall'Ara",
+          "Artemio Franchi",
+          "Ennio Tardini",
+          "Mapei Stadium"
+        ],
+        [
+          "¿Qué técnico alemán llegó al Bologna en junio de 2026?",
+          "Domenico Tedesco",
+          "Julian Nagelsmann",
+          "Thomas Tuchel",
+          "Roger Schmidt"
+        ],
+        [
+          "¿Cuántos Scudetti tiene el Bologna?",
+          "7",
+          "5",
+          "3",
+          "9"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Genoa",
+      "city": "Génova",
+      "pts": 2,
+      "col": [
+        "#A3001E",
+        "#002A5C"
+      ],
+      "pat": "v",
+      "code": "GEN",
+      "espnId": 3263,
+      "lat": 44.4164,
+      "lon": 8.9525,
+      "qs": [
+        [
+          "¿En qué año se fundó el Genoa, el club más antiguo de Italia?",
+          "1893",
+          "1897",
+          "1899",
+          "1905"
+        ],
+        [
+          "¿Cuántos Scudetti tiene el Genoa?",
+          "9",
+          "7",
+          "5",
+          "11"
+        ],
+        [
+          "¿Cómo se llama el estadio que el Genoa comparte con la Sampdoria?",
+          "Luigi Ferraris",
+          "Marassi Nuovo",
+          "Carlo Castellani",
+          "Picco"
+        ],
+        [
+          "¿Cómo se llama el derbi entre Genoa y Sampdoria?",
+          "Derby della Lanterna",
+          "Derby della Mole",
+          "Derby del Mare",
+          "Derby di Liguria"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Parma",
+      "city": "Parma",
+      "pts": 2,
+      "col": [
+        "#FFD200",
+        "#1B3E8A"
+      ],
+      "pat": "s",
+      "code": "PAR",
+      "espnId": 115,
+      "lat": 44.795,
+      "lon": 10.3384,
+      "qs": [
+        [
+          "¿Cuántas Copas UEFA ganó el Parma en los 90?",
+          "2",
+          "1",
+          "3",
+          "0"
+        ],
+        [
+          "¿Cómo se llama el estadio del Parma?",
+          "Ennio Tardini",
+          "Renato Dall'Ara",
+          "Mapei Stadium",
+          "Bentegodi"
+        ],
+        [
+          "¿Qué portero campeón del mundo debutó en el Parma en 1995?",
+          "Gianluigi Buffon",
+          "Francesco Toldo",
+          "Angelo Peruzzi",
+          "Walter Zenga"
+        ],
+        [
+          "¿Qué símbolo lleva la camiseta clásica del Parma?",
+          "Una cruz",
+          "Una estrella",
+          "Un águila",
+          "Un toro"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Como",
+      "city": "Como",
+      "pts": 1,
+      "col": [
+        "#1A3D8F",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "COM",
+      "espnId": 2572,
+      "lat": 45.8139,
+      "lon": 9.0723,
+      "qs": [
+        [
+          "¿Qué exjugador del Barça y Arsenal dirige al Como?",
+          "Cesc Fàbregas",
+          "Xavi Hernández",
+          "Andrés Iniesta",
+          "Mikel Arteta"
+        ],
+        [
+          "¿A orillas de qué lago está el estadio del Como?",
+          "Lago de Como",
+          "Lago de Garda",
+          "Lago Maggiore",
+          "Lago de Iseo"
+        ],
+        [
+          "¿A qué competición se clasificó el Como para 2026-27?",
+          "Champions League",
+          "Europa League",
+          "Conference League",
+          "Ninguna"
+        ],
+        [
+          "¿Cómo se llama el estadio del Como?",
+          "Giuseppe Sinigaglia",
+          "Brianteo",
+          "Carlo Castellani",
+          "Romeo Menti"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Cagliari",
+      "city": "Cagliari",
+      "pts": 1,
+      "col": [
+        "#002350",
+        "#A50F1E"
+      ],
+      "pat": "v",
+      "code": "CAG",
+      "espnId": 2925,
+      "lat": 39.1999,
+      "lon": 9.1378,
+      "qs": [
+        [
+          "¿En qué año ganó el Cagliari su único Scudetto?",
+          "1970",
+          "1968",
+          "1975",
+          "1965"
+        ],
+        [
+          "¿Qué delantero fue el héroe del Scudetto del Cagliari?",
+          "Gigi Riva",
+          "Gianfranco Zola",
+          "David Suazo",
+          "Enzo Francescoli"
+        ],
+        [
+          "¿En qué isla juega el Cagliari?",
+          "Cerdeña",
+          "Sicilia",
+          "Córcega",
+          "Elba"
+        ],
+        [
+          "¿Cómo se llama el estadio actual del Cagliari?",
+          "Unipol Domus",
+          "Sant'Elia",
+          "Is Arenas",
+          "Renzo Barbera"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Udinese",
+      "city": "Udine",
+      "pts": 1,
+      "col": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "UDI",
+      "espnId": 118,
+      "lat": 46.0817,
+      "lon": 13.2,
+      "qs": [
+        [
+          "¿Quién es el máximo goleador histórico de la Udinese?",
+          "Antonio Di Natale",
+          "Oliver Bierhoff",
+          "Márcio Amoroso",
+          "Vincenzo Iaquinta"
+        ],
+        [
+          "¿Qué estrella brasileña jugó en la Udinese entre 1983 y 1985?",
+          "Zico",
+          "Sócrates",
+          "Falcão",
+          "Careca"
+        ],
+        [
+          "¿En qué región italiana está Udine?",
+          "Friuli-Venecia Julia",
+          "Véneto",
+          "Lombardía",
+          "Trentino"
+        ],
+        [
+          "¿Cómo se llamaba históricamente el estadio de la Udinese?",
+          "Stadio Friuli",
+          "Stadio Euganeo",
+          "Stadio Rocco",
+          "Stadio Bentegodi"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Sassuolo",
+      "city": "Sassuolo",
+      "pts": 1,
+      "col": [
+        "#00A752",
+        "#000000"
+      ],
+      "pat": "v",
+      "code": "SAS",
+      "espnId": 3997,
+      "lat": 44.7148,
+      "lon": 10.6497,
+      "qs": [
+        [
+          "¿En qué ciudad juega el Sassuolo como local?",
+          "Reggio Emilia",
+          "Módena",
+          "Parma",
+          "Bolonia"
+        ],
+        [
+          "¿Cómo se llama el estadio del Sassuolo?",
+          "Mapei Stadium",
+          "Ennio Tardini",
+          "Alberto Braglia",
+          "Renato Dall'Ara"
+        ],
+        [
+          "¿Qué delantero es el máximo goleador histórico del Sassuolo?",
+          "Domenico Berardi",
+          "Gianluca Scamacca",
+          "Francesco Caputo",
+          "Simone Zaza"
+        ],
+        [
+          "¿En qué temporada debutó el Sassuolo en la Serie A?",
+          "2013-14",
+          "2010-11",
+          "2016-17",
+          "2008-09"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Lecce",
+      "city": "Lecce",
+      "pts": 1,
+      "col": [
+        "#FFE100",
+        "#E30613"
+      ],
+      "pat": "v",
+      "code": "LEC",
+      "espnId": 113,
+      "lat": 40.3654,
+      "lon": 18.2093,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio del Lecce?",
+          "Via del Mare",
+          "San Nicola",
+          "Arechi",
+          "Ezio Scida"
+        ],
+        [
+          "¿En qué región del sur de Italia está Lecce?",
+          "Apulia (Salento)",
+          "Calabria",
+          "Campania",
+          "Basilicata"
+        ],
+        [
+          "¿Cuál es el apodo del Lecce?",
+          "Giallorossi",
+          "Rossoneri",
+          "Biancocelesti",
+          "Neroverdi"
+        ],
+        [
+          "¿Qué colores tiene el Lecce?",
+          "Amarillo y rojo",
+          "Rojo y negro",
+          "Azul y blanco",
+          "Verde y negro"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Monza",
+      "city": "Monza",
+      "pts": 1,
+      "col": [
+        "#E30613",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "MON",
+      "espnId": 4007,
+      "lat": 45.5822,
+      "lon": 9.3081,
+      "qs": [
+        [
+          "¿Qué dueños llevaron al Monza a su primera Serie A en 2022?",
+          "Silvio Berlusconi y Adriano Galliani",
+          "Massimo Moratti y Marco Tronchetti",
+          "Andrea Agnelli y Beppe Marotta",
+          "Urbano Cairo y Antonio Comi"
+        ],
+        [
+          "¿Qué técnico eligió el Monza para su regreso a la Serie A 2026-27?",
+          "Ivan Juric",
+          "Raffaele Palladino",
+          "Alessandro Nesta",
+          "Paolo Bianco"
+        ],
+        [
+          "¿Cómo volvió el Monza a la Serie A para 2026-27?",
+          "Por los playoffs de Serie B",
+          "Como campeón",
+          "Como segundo",
+          "Por repechaje administrativo"
+        ],
+        [
+          "¿En qué región está Monza?",
+          "Lombardía",
+          "Piamonte",
+          "Véneto",
+          "Emilia-Romaña"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Frosinone",
+      "city": "Frosinone",
+      "pts": 1,
+      "col": [
+        "#FFD700",
+        "#00489A"
+      ],
+      "pat": "s",
+      "code": "FRO",
+      "espnId": 4057,
+      "lat": 41.643,
+      "lon": 13.3292,
+      "qs": [
+        [
+          "¿En qué posición de la Serie B 2025-26 ascendió el Frosinone?",
+          "2.º",
+          "1.º",
+          "3.º",
+          "Playoffs"
+        ],
+        [
+          "¿Cuál es el apodo del Frosinone?",
+          "Ciociari",
+          "Brianzoli",
+          "Isolani",
+          "Lagunari"
+        ],
+        [
+          "¿Cómo se llama el estadio del Frosinone?",
+          "Benito Stirpe",
+          "Matusa Nuovo",
+          "Pier Luigi Penzo",
+          "Arechi"
+        ],
+        [
+          "¿En qué temporada debutó el Frosinone en la Serie A?",
+          "2015-16",
+          "2010-11",
+          "2018-19",
+          "2023-24"
+        ]
+      ]
+    },
+    {
+      "k": "it",
+      "name": "Venezia",
+      "city": "Venecia",
+      "pts": 1,
+      "col": [
+        "#000000",
+        "#F47920"
+      ],
+      "pat": "s",
+      "code": "VEN",
+      "espnId": 17530,
+      "lat": 45.4275,
+      "lon": 12.3647,
+      "qs": [
+        [
+          "¿En qué posición terminó el Venezia la Serie B 2025-26?",
+          "Campeón",
+          "Segundo",
+          "Tercero",
+          "Ganó los playoffs"
+        ],
+        [
+          "¿Cómo llegan muchos aficionados al estadio Pier Luigi Penzo?",
+          "En barco",
+          "En teleférico",
+          "En tren subterráneo",
+          "A pie por un puente de 5 km"
+        ],
+        [
+          "¿Qué tres colores identifican al Venezia?",
+          "Negro, naranja y verde",
+          "Rojo, blanco y azul",
+          "Negro, blanco y oro",
+          "Azul, amarillo y rojo"
+        ],
+        [
+          "¿Qué copa nacional ganó el Venezia en 1941?",
+          "Coppa Italia",
+          "Supercoppa",
+          "Copa Mitropa",
+          "Coppa delle Alpi"
+        ]
+      ]
+    }
+  ]
+}
