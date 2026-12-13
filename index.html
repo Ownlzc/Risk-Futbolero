@@ -1,4 +1,4 @@
-<!DOCTYPE html
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -70,7 +70,19 @@ background:radial-gradient(ellipse 60% 45% at 50% 0%,rgba(18,181,242,.35),transp
 .or{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:13px;margin:18px 0 4px}
 .or::before,.or::after{content:"";flex:1;border-top:1px solid var(--line)}
 .rooms{display:grid;gap:8px;margin-top:8px}
-.roomi{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:12px;background:var(--card);text-align:left;width:100%}
+.roomi{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);text-align:left;width:100%}
+.roomi .btn{padding:8px 16px;flex:none}
+.rooms{max-height:260px;overflow-y:auto}
+.quick{margin-top:16px;font-size:20px;padding:14px;font-family:Anton,sans-serif;font-weight:400;letter-spacing:.02em;box-shadow:0 0 30px rgba(18,181,242,.35)}
+.sw{position:relative;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);margin-top:12px;cursor:pointer;min-height:56px}
+.sw input{position:absolute;opacity:0;width:1px;height:1px}
+.sw .knob{width:48px;height:28px;border-radius:99px;background:var(--line);position:relative;flex:none;transition:background .2s}
+.sw .knob::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw input:checked+.knob{background:var(--blue)}
+.sw input:checked+.knob::after{transform:translateX(20px)}
+.sw input:focus-visible+.knob{outline:3px solid var(--blue);outline-offset:2px}
+.sw div{flex:1}
+.sw small{display:block;color:var(--mute);font-size:13px}
 .roomi span{flex:1}
 .roomi small{color:var(--mute)}
 .empty{color:var(--mute);font-size:14px;margin:6px 0 0}
@@ -87,12 +99,17 @@ background:radial-gradient(ellipse 60% 45% at 50% 0%,rgba(18,181,242,.35),transp
     <p class="sub">Partidas de 5 a 10 minutos. Gana quien sume más puntos.</p>
     <label class="lb" for="myName">Tu nombre</label>
     <input id="myName" maxlength="16" autocomplete="nickname" placeholder="Cómo te verán los demás">
-    <label class="lb">Duración (si creas sala)</label>
+    <button class="btn full quick" id="quick">Partida rápida</button>
+    <label class="lb">Salas públicas abiertas</label>
+    <div class="rooms" id="pubList"><p class="empty">Conectando…</p></div>
+    <div class="or">o crea tu sala</div>
+    <label class="lb">Duración</label>
     <div class="row" id="durO"></div>
-    <button class="btn full" id="create" style="margin-top:16px">Crear sala</button>
+    <label class="sw"><input type="checkbox" id="pubToggle" checked><span class="knob"></span><div><b id="pubLbl">Sala pública</b><small id="pubHint">Aparece en la lista y en Partida rápida</small></div></label>
+    <button class="btn full" id="create" style="margin-top:12px">Crear sala</button>
     <div class="or">o únete con un código</div>
     <div class="row"><input id="joinCode" maxlength="4" placeholder="Ej. K7QM" autocapitalize="characters" autocomplete="off" spellcheck="false" style="flex:1;width:auto;text-transform:uppercase;letter-spacing:.2em;font-weight:700"><button class="btn ghost" id="joinBtn">Unirme</button></div>
-    <p class="status" id="oStatus"></p>
+    <p class="status" id="oStatus" role="status"></p>
     <div class="or">o sin internet</div>
     <button class="btn ghost full" id="mLocal">Jugar en este dispositivo</button>
   </div>
@@ -114,7 +131,7 @@ background:radial-gradient(ellipse 60% 45% at 50% 0%,rgba(18,181,242,.35),transp
 <div id="wait" class="modal" hidden>
   <div class="card">
     <h2>Sala de espera</h2>
-    <p class="sub">Comparte el código o el enlace. Entran hasta 4 jugadores.</p>
+    <p class="sub" id="wSub">Comparte el código o el enlace. Entran hasta 4 jugadores.</p>
     <div class="code" id="wCode">----</div>
     <div class="row" style="margin:12px 0 4px">
       <button class="btn full" id="wCopy" style="flex:1">Copiar enlace de invitación</button>
@@ -453,21 +470,24 @@ function crest(c){
 }
 const crestSvg=c=>`<svg viewBox="0 0 60 72" aria-hidden="true">${crest(c)}</svg>`;
 
-/* ===== Escudos reales desde TheSportsDB (con caché y respaldo) ===== */
-const API_Q={BOC:['Boca Juniors'],RIV:['River Plate'],IND:['Independiente','CA Independiente'],RAC:['Racing Club'],SLO:['San Lorenzo'],
+/* ===== Escudos reales desde TheSportsDB =====
+   Nombre exacto en inglés de cada club en TheSportsDB (se prueban en orden). */
+const API_Q={
+BOC:['Boca Juniors'],RIV:['River Plate'],IND:['Independiente','CA Independiente'],RAC:['Racing Club'],SLO:['San Lorenzo'],
 AME:['Club America','America'],GDL:['Guadalajara','Chivas Guadalajara'],CAZ:['Cruz Azul'],PUM:['Pumas UNAM','UNAM'],TIG:['Tigres UANL','Tigres'],MTY:['Monterrey','CF Monterrey'],
-FLA:['Flamengo'],PAL:['Palmeiras'],COR:['Corinthians'],SAO:['Sao Paulo'],SAN:['Santos'],GRE:['Gremio','Grêmio'],
-RMA:['Real Madrid'],BAR:['Barcelona'],ATM:['Atletico Madrid','Atlético Madrid'],SEV:['Sevilla'],ATH:['Athletic Bilbao','Athletic Club'],
-BAY:['Bayern Munich','Bayern München'],BVB:['Borussia Dortmund'],B04:['Bayer Leverkusen'],SGE:['Eintracht Frankfurt'],
-JUV:['Juventus'],MIL:['AC Milan','Milan'],INT:['Inter Milan','Inter'],ROM:['AS Roma','Roma'],NAP:['Napoli','SSC Napoli'],
+FLA:['Flamengo'],PAL:['Palmeiras'],COR:['Corinthians'],SAO:['Sao Paulo'],SAN:['Santos'],GRE:['Gremio'],
+RMA:['Real Madrid'],BAR:['Barcelona'],ATM:['Atletico Madrid'],SEV:['Sevilla'],ATH:['Athletic Bilbao','Athletic Club'],
+BAY:['Bayern Munich'],BVB:['Borussia Dortmund','Dortmund'],B04:['Bayer Leverkusen','Leverkusen'],SGE:['Eintracht Frankfurt'],
+JUV:['Juventus'],MIL:['AC Milan','Milan'],INT:['Inter Milan','Inter'],ROM:['AS Roma','Roma'],NAP:['Napoli'],
 MUN:['Manchester United'],LIV:['Liverpool'],ARS:['Arsenal'],CHE:['Chelsea'],MCI:['Manchester City'],TOT:['Tottenham Hotspur','Tottenham'],
-SLB:['Benfica','SL Benfica'],FCP:['FC Porto','Porto'],SCP:['Sporting CP','Sporting Lisbon']};
+SLB:['Benfica'],FCP:['FC Porto','Porto'],SCP:['Sporting CP','Sporting Lisbon']};
 const API_COUNTRY={ar:'Argentina',mx:'Mexico',br:'Brazil',es:'Spain',de:'Germany',it:'Italy',en:'England',pt:'Portugal'};
-const BKEY='riskfut-badges-v1',DAY=864e5;
-let BC={};try{BC=JSON.parse(localStorage.getItem(BKEY)||'{}')||{}}catch(e){BC={}}
+const BKEY='escudos_v2',DAY=864e5;
+let BC={};
+try{const raw=JSON.parse(localStorage.getItem(BKEY)||'{}')||{};for(const k in raw)if(raw[k]&&typeof raw[k].u==='string'&&/^https:\/\//.test(raw[k].u))BC[k]=raw[k]}catch(e){BC={}}
 const saveBC=()=>{try{localStorage.setItem(BKEY,JSON.stringify(BC))}catch(e){}};
-const BOK={};
-const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const BOK={},BFAIL={};
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 function badgeUrl(c){const e=BC[c.code];return e&&e.u&&BOK[e.u]===true?e.u:null}
 function crestBox(c){const u=badgeUrl(c);return u?`<img class="bd" src="${esc(u)}" alt="" loading="lazy" decoding="async">`:crestSvg(c)}
 function preload(code){
@@ -475,26 +495,30 @@ function preload(code){
   const u=e.u;BOK[u]='wait';
   const im=new Image();
   im.onload=()=>{BOK[u]=true;refreshBadges()};
-  im.onerror=()=>{BOK[u]=false;if(BC[code]&&BC[code].u===u){BC[code]={u:'',t:Date.now()};saveBC()}};
+  im.onerror=()=>{BOK[u]=false;BFAIL[code]=1;if(BC[code]&&BC[code].u===u){delete BC[code];saveBC()}};
   im.src=u;
 }
 let rbT;
 function refreshBadges(){clearTimeout(rbT);rbT=setTimeout(()=>{if(!G)return;panel();if(zk&&!anim)drawCrests()},120)}
-function needs(code){const e=BC[code];if(!e)return true;if(e.u)return Date.now()-e.t>30*DAY;return Date.now()-e.t>3*DAY}
-const BQ=[];let bRun=false;
+function needs(code){if(BFAIL[code])return false;const e=BC[code];return !e||!e.u||Date.now()-e.t>30*DAY}
+const BQ=[],MAXC=3;let bActive=0,bPaused=false;
 function wantBadges(codes,front){
-  for(const code of codes){if(!needs(code)){preload(code);continue}const i=BQ.indexOf(code);if(i>=0){if(front){BQ.splice(i,1);BQ.unshift(code)}continue}front?BQ.unshift(code):BQ.push(code)}
-  if(!bRun)runBadges();
-}
-const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-async function runBadges(){
-  bRun=true;
-  while(BQ.length){
-    const code=BQ.shift();
-    try{await fetchBadge(code);await sleep(1100)}
-    catch(e){if(e&&e.message==='rate'){BQ.unshift(code);await sleep(15000)}else await sleep(1500)}
+  const add=[];
+  for(const code of codes){
+    if(!needs(code)){preload(code);continue}
+    const i=BQ.indexOf(code);if(i>=0)BQ.splice(i,1);
+    add.push(code);
   }
-  bRun=false;
+  if(front)BQ.unshift(...add);else BQ.push(...add);
+  pumpBadges();
+}
+function pumpBadges(){
+  while(!bPaused&&bActive<MAXC&&BQ.length){
+    const code=BQ.shift();bActive++;
+    fetchBadge(code)
+      .catch(e=>{if(e&&e.message==='rate'){BQ.push(code);if(!bPaused){bPaused=true;setTimeout(()=>{bPaused=false;pumpBadges()},8000)}}else BFAIL[code]=1})
+      .finally(()=>{bActive--;setTimeout(pumpBadges,200)});
+  }
 }
 async function fetchBadge(code){
   const club=ALL.find(c=>c.code===code);if(!club)return;
@@ -506,12 +530,13 @@ async function fetchBadge(code){
     const j=await r.json();
     const teams=(j&&Array.isArray(j.teams)?j.teams:[]).filter(t=>t&&t.strSport==='Soccer'&&t.strCountry===country&&!/women|femen|fem\b|\bu-?\d{2}\b|\bsub-?\d{2}\b|\bb\b|\bii\b|reserv/i.test(t.strTeam||'')&&(t.strGender||'Male')!=='Female');
     if(!teams.length)continue;
-    const nq=norm(q),score=t=>{const nt=norm(t.strTeam),alt=norm(t.strTeamAlternate);let s=0;if(nt===nq)s+=5;else if(nt.includes(nq)||nq.includes(nt))s+=3;if(alt.split(' ').join(' ').includes(nq))s+=1;if(t.strBadge||t.strTeamBadge)s+=1;return s};
+    const nq=norm(q),score=t=>{const nt=norm(t.strTeam),alt=norm(t.strTeamAlternate);let s=0;if(nt===nq)s+=5;else if(nt.includes(nq)||nq.includes(nt))s+=3;if(alt.includes(nq))s+=1;if(t.strBadge||t.strTeamBadge)s+=1;return s};
     teams.sort((a,b)=>score(b)-score(a));
-    let u=teams[0].strBadge||teams[0].strTeamBadge||'';
+    const team=teams[0];
+    let u=team.strBadge||team.strTeamBadge||'';
     if(u){u=u.replace(/^http:\/\//,'https://');BC[code]={u,t:Date.now()};saveBC();preload(code);return}
   }
-  BC[code]={u:'',t:Date.now()};saveBC();
+  BFAIL[code]=1;
 }
 for(const code in BC)preload(code);
 
@@ -778,7 +803,7 @@ setInterval(()=>{
 },250);
 
 /* ===== Menús ===== */
-let S={n:2,names:['Jugador 1','Jugador 2','Jugador 3','Jugador 4'],min:7,me:''};
+let S={n:2,names:['Jugador 1','Jugador 2','Jugador 3','Jugador 4'],min:7,me:'',pub:true};
 try{const s=JSON.parse(localStorage.getItem('riskfut2')||'null');if(s)S=Object.assign(S,s)}catch(e){}
 const save=()=>{try{localStorage.setItem('riskfut2',JSON.stringify(S))}catch(e){}};
 function show(id){for(const m of ['home','local','wait'])$('#'+m).hidden=m!==id}
@@ -801,6 +826,8 @@ $('#playL').addEventListener('click',()=>{
 });
 function homeUI(prefill){
   $('#myName').value=S.me||'';durRow($('#durO'));
+  $('#pubToggle').checked=S.pub!==false;$('#pubLbl').textContent=S.pub!==false?'Sala pública':'Sala privada';$('#pubHint').textContent=S.pub!==false?'Aparece en la lista y en Partida rápida':'Solo entran quienes tengan el código';
+  renderPub();
   if(prefill)$('#joinCode').value=prefill;
   $('#oStatus').textContent=FB===undefined?'Conectando con el servidor…':(FB?'':'No se pudo conectar con el servidor online. Puedes jugar en este dispositivo.');
   show('home');
@@ -814,11 +841,12 @@ let FB,code=null,unsubRoom=null,unsubConn=null,meRef=null,roomRef=null,gRef=null
 let fbResolve;const fbReady=new Promise(r=>{fbResolve=r});
 function onFb(){
   if(FB)return;FB=window.RF_FB||null;fbResolve(FB);
-  if(FB){FB.onValue(FB.ref(FB.db,'.info/serverTimeOffset'),s=>{SKEW=s.val()||0});if(!$('#home').hidden)$('#oStatus').textContent=''}
+  if(FB){FB.onValue(FB.ref(FB.db,'.info/serverTimeOffset'),s=>{SKEW=s.val()||0});if(!$('#home').hidden)$('#oStatus').textContent='';subPublic()}
+  renderPub();
 }
 if(window.RF_FB)onFb();else window.addEventListener('fb-ready',onFb);
-window.addEventListener('fb-error',()=>{if(FB===undefined){FB=null;fbResolve(null);if(!$('#home').hidden)$('#oStatus').textContent='No se pudo conectar con el servidor online. Puedes jugar en este dispositivo.'}});
-setTimeout(()=>{if(FB===undefined){FB=null;fbResolve(null);if(!$('#home').hidden)$('#oStatus').textContent='No se pudo conectar con el servidor online. Puedes jugar en este dispositivo.'}},15000);
+window.addEventListener('fb-error',()=>{if(FB===undefined){FB=null;fbResolve(null);renderPub();if(!$('#home').hidden)$('#oStatus').textContent='No se pudo conectar con el servidor online. Puedes jugar en este dispositivo.'}});
+setTimeout(()=>{if(FB===undefined){FB=null;fbResolve(null);renderPub();if(!$('#home').hidden)$('#oStatus').textContent='No se pudo conectar con el servidor online. Puedes jugar en este dispositivo.'}},15000);
 
 const PID=(()=>{const k='riskfut-pid';let v=null;try{v=sessionStorage.getItem(k)}catch(e){}if(!v){v=Array.from(crypto.getRandomValues(new Uint8Array(9)),b=>'abcdefghijklmnopqrstuvwxyz0123456789'[b%36]).join('');try{sessionStorage.setItem(k,v)}catch(e){}}return v})();
 const SKEY='riskfut-session';
@@ -853,10 +881,13 @@ function effHost(){
 const isEffHost=()=>mode==='online'&&effHost()===PID;
 const onlineList=()=>Object.entries(PL).filter(([,v])=>v&&v.on!==false).sort((a,b)=>(a[1].t||0)-(b[1].t||0));
 
-$('#create').addEventListener('click',createRoom);
-$('#joinBtn').addEventListener('click',()=>joinRoom(cleanCode($('#joinCode').value)));
+$('#create').addEventListener('click',()=>guard(()=>createRoom($('#pubToggle').checked)));
+$('#joinBtn').addEventListener('click',()=>guard(()=>joinByCode(cleanCode($('#joinCode').value))));
+$('#quick').addEventListener('click',()=>guard(quickMatch));
 $('#joinCode').addEventListener('input',e=>{const v=cleanCode(e.target.value);if(e.target.value!==v)e.target.value=v});
-$('#joinCode').addEventListener('keydown',e=>{if(e.key==='Enter')joinRoom(cleanCode($('#joinCode').value))});
+$('#joinCode').addEventListener('keydown',e=>{if(e.key==='Enter')guard(()=>joinByCode(cleanCode($('#joinCode').value)))});
+$('#pubToggle').addEventListener('change',e=>{S.pub=e.target.checked;save();$('#pubLbl').textContent=S.pub?'Sala pública':'Sala privada';$('#pubHint').textContent=S.pub?'Aparece en la lista y en Partida rápida':'Solo entran quienes tengan el código'});
+$('#pubList').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)guard(()=>joinByCode(b.dataset.c))});
 
 function readMe(){
   const nm=($('#myName').value||'').trim().slice(0,16);
@@ -864,52 +895,101 @@ function readMe(){
   S.me=nm;save();return nm;
 }
 async function needFb(){
+  if(FB)return FB;
   $('#oStatus').textContent='Conectando…';
   const f=await fbReady;
   if(!f){$('#oStatus').textContent='No se pudo conectar con el servidor online. Revisa tu internet.';return null}
   return f;
 }
 let busy=false;
-async function createRoom(){
-  if(busy||!readMe())return;
-  const f=await needFb();if(!f)return;
-  busy=true;$('#create').disabled=true;
-  try{
-    let c=null;
-    for(let t=0;t<8&&!c;t++){
-      const cand=Array.from(crypto.getRandomValues(new Uint8Array(4)),b=>CODE_ABC[b%CODE_ABC.length]).join('');
-      const s=await f.get(f.ref(f.db,'rooms/'+cand));
-      const v=s.val();
-      const stale=v&&v.g&&(v.g.ph==='end'||((v.g.created||0)<Date.now()-6*36e5));
-      if(!s.exists()||stale)c=cand;
-    }
-    if(!c){$('#oStatus').textContent='No se pudo crear la sala. Intenta de nuevo.';return}
-    await f.set(f.ref(f.db,'rooms/'+c),{g:{ph:'wait',min:S.min,host:PID,code:c,own:'-'.repeat(N),cur:0,st:0,created:f.serverTimestamp()}});
-    await enterRoom(c);
-  }catch(e){console.warn(e);$('#oStatus').textContent='No se pudo crear la sala. Revisa las reglas de tu base de datos.'}
-  finally{busy=false;$('#create').disabled=false}
-}
-async function joinRoom(c){
+async function guard(fn){
   if(busy)return;
-  if(c.length!==4){$('#oStatus').textContent='El código tiene 4 caracteres.';return}
   if(!readMe())return;
-  const f=await needFb();if(!f)return;
-  busy=true;$('#joinBtn').disabled=true;
-  try{
-    const s=await f.get(f.ref(f.db,'rooms/'+c));
-    if(!s.exists()||!s.val().g){$('#oStatus').textContent=`No encontramos la sala ${c}.`;return}
-    const v=s.val(),pls=v.players||{},onl=Object.entries(pls).filter(([,x])=>x&&x.on!==false);
-    if(v.g.ph==='wait'&&onl.length>=4&&!pls[PID]){$('#oStatus').textContent='La sala está llena (4 jugadores).';return}
-    await enterRoom(c);
-    if(v.g.ph!=='wait'&&!(Array.isArray(v.g.pl)?v.g.pl:Object.values(v.g.pl||{})).some(p=>p&&p.p===PID))toast('La partida ya empezó: entras como espectador');
-  }catch(e){console.warn(e);$('#oStatus').textContent='No se pudo entrar a la sala. Intenta de nuevo.'}
-  finally{busy=false;$('#joinBtn').disabled=false}
+  if(!await needFb())return;
+  busy=true;for(const id of ['create','joinBtn','quick'])$('#'+id).disabled=true;
+  try{await fn()}catch(e){console.warn(e);$('#oStatus').textContent='Algo falló con la conexión. Intenta de nuevo.'}
+  finally{busy=false;for(const id of ['create','joinBtn','quick'])$('#'+id).disabled=false}
 }
+const salaPath=c=>'salas/'+c;
+async function createRoom(pub){
+  const f=FB;
+  $('#oStatus').textContent='Creando sala…';
+  let c=null;
+  for(let t=0;t<8&&!c;t++){
+    const cand=Array.from(crypto.getRandomValues(new Uint8Array(4)),b=>CODE_ABC[b%CODE_ABC.length]).join('');
+    const s=await f.get(f.ref(f.db,salaPath(cand)));
+    const v=s.val();
+    const stale=v&&(v.estado==='terminada'||v.estado==='cerrada'||(v.actividad||0)<Date.now()-6*36e5);
+    if(!s.exists()||stale)c=cand;
+  }
+  if(!c){$('#oStatus').textContent='No se pudo crear la sala. Intenta de nuevo.';return false}
+  await f.set(f.ref(f.db,salaPath(c)),{
+    publica:!!pub,estado:'esperando',anfitrion:S.me,hostId:PID,jugadores:1,cupo:4,duracion:S.min,
+    actividad:f.serverTimestamp(),creada:f.serverTimestamp(),
+    g:{ph:'wait',min:S.min,host:PID,code:c,own:'-'.repeat(N),cur:0,st:0,created:f.serverTimestamp()}
+  });
+  await enterRoom(c);
+  return true;
+}
+async function tryJoin(c,onlyOpen){
+  const f=FB;
+  const s=await f.get(f.ref(f.db,salaPath(c)));
+  const v=s.val();
+  if(!v||!v.g)return 'nf';
+  const pls=v.players||{},onl=Object.entries(pls).filter(([,x])=>x&&x.on!==false);
+  if(onlyOpen&&(v.estado!=='esperando'||v.publica!==true))return 'closed';
+  if(v.g.ph==='wait'&&onl.length>=4&&!pls[PID])return 'full';
+  await enterRoom(c);
+  if(v.g.ph!=='wait'&&!(Array.isArray(v.g.pl)?v.g.pl:Object.values(v.g.pl||{})).some(p=>p&&p.p===PID))toast('La partida ya empezó: entras como espectador');
+  return 'ok';
+}
+async function joinByCode(c){
+  if(c.length!==4){$('#oStatus').textContent='El código tiene 4 caracteres.';return}
+  $('#oStatus').textContent=`Entrando a la sala ${c}…`;
+  const r=await tryJoin(c,false);
+  if(r==='nf')$('#oStatus').textContent=`No encontramos la sala ${c}.`;
+  else if(r==='full')$('#oStatus').textContent='La sala está llena (4 jugadores).';
+}
+async function quickMatch(){
+  const f=FB;
+  $('#oStatus').textContent='Buscando una sala pública…';
+  const s=await f.get(f.query(f.ref(f.db,'salas'),f.orderByChild('estado'),f.equalTo('esperando')));
+  pubRooms=s.val()||{};renderPub();
+  for(const o of openRooms()){
+    const r=await tryJoin(o.c,true);
+    if(r==='ok')return;
+  }
+  $('#oStatus').textContent='No hay salas abiertas: creando una pública…';
+  await createRoom(true);
+  toast('Sala pública creada. Esperando rival…');
+}
+
+/* Lista en tiempo real de salas públicas abiertas */
+let pubRooms={},pubUnsub=null;
+function subPublic(){
+  if(!FB||pubUnsub)return;
+  pubUnsub=FB.onValue(FB.query(FB.ref(FB.db,'salas'),FB.orderByChild('estado'),FB.equalTo('esperando')),
+    s=>{pubRooms=s.val()||{};renderPub()},
+    e=>{console.warn(e);$('#pubList').innerHTML='<p class="empty">No se pudo cargar la lista de salas.</p>'});
+}
+function openRooms(){
+  const t=now();
+  return Object.entries(pubRooms).map(([c,v])=>({c,v,n:Object.values((v&&v.players)||{}).filter(p=>p&&p.on!==false).length}))
+    .filter(o=>/^[A-Z0-9]{4}$/.test(o.c)&&o.v&&o.v.publica===true&&o.v.estado==='esperando'&&o.n>0&&o.n<4&&t-(o.v.actividad||0)<15*60000&&o.c!==code)
+    .sort((a,b)=>b.n-a.n||(b.v.actividad||0)-(a.v.actividad||0));
+}
+function renderPub(){
+  if(!FB){$('#pubList').innerHTML=`<p class="empty">${FB===null?'Sin conexión al servidor online.':'Conectando…'}</p>`;return}
+  const rs=openRooms();
+  $('#pubList').innerHTML=rs.length?rs.slice(0,20).map(o=>`<div class="roomi"><span><b>${esc(String(o.v.anfitrion||'Sala').slice(0,16))}</b><br><small>${o.n}/4 jugadores · ${+o.v.duracion||7} min</small></span><button class="btn" data-c="${o.c}">Unirse</button></div>`).join(''):'<p class="empty">No hay salas públicas abiertas. Usa Partida rápida o crea una.</p>';
+}
+setInterval(()=>{if(!$('#home').hidden)renderPub()},30000);
+
 async function enterRoom(c){
   const f=FB;
   if(unsubRoom)unsubRoom();if(unsubConn)unsubConn();
-  code=c;mode='online';G=null;PL={};lastVw=undefined;
-  roomRef=f.ref(f.db,'rooms/'+c);gRef=f.ref(f.db,'rooms/'+c+'/g');meRef=f.ref(f.db,'rooms/'+c+'/players/'+PID);
+  code=c;mode='online';G=null;PL={};lastVw=undefined;lastPh=null;closeArmed=false;
+  roomRef=f.ref(f.db,salaPath(c));gRef=f.ref(f.db,salaPath(c)+'/g');meRef=f.ref(f.db,salaPath(c)+'/players/'+PID);
   const me=await f.get(meRef);
   if(me.exists())await f.update(meRef,{n:S.me,on:true,off:null});
   else await f.set(meRef,{n:S.me,on:true,t:f.serverTimestamp()});
@@ -917,24 +997,60 @@ async function enterRoom(c){
   saveSession(c);
   try{history.replaceState(null,'',location.pathname+'?sala='+c)}catch(e){}
   unsubConn=f.onValue(f.ref(f.db,'.info/connected'),s=>{
-    if(s.val()===true&&code===c&&meRef){f.update(meRef,{on:true,off:null}).catch(()=>{});f.onDisconnect(meRef).update({on:false,off:f.serverTimestamp()}).catch(()=>{})}
+    if(s.val()===true&&code===c&&meRef){
+      closeArmed=false;
+      f.update(meRef,{on:true,off:null}).catch(()=>{});
+      f.onDisconnect(meRef).update({on:false,off:f.serverTimestamp()}).catch(()=>{});
+    }
   });
   unsubRoom=f.onValue(roomRef,onRoomSnap,e=>{console.warn(e);toast('Se perdió el acceso a la sala');leaveAll(true)});
   $('#oStatus').textContent='';
 }
-let lastPh=null;
+
+/* Cierre automático de la sala si el anfitrión se desconecta mientras espera */
+let closeArmed=false;
+function armClose(){
+  if(closeArmed||!FB||!roomRef)return;closeArmed=true;
+  FB.onDisconnect(roomRef).update({estado:'cerrada'}).catch(()=>{closeArmed=false});
+}
+function disarmClose(){
+  if(!closeArmed||!FB||!roomRef)return;closeArmed=false;
+  FB.onDisconnect(roomRef).cancel().then(()=>{if(meRef)return FB.onDisconnect(meRef).update({on:false,off:FB.serverTimestamp()})}).catch(()=>{});
+}
+function maintain(v){
+  if(!FB||!roomRef||!G)return;
+  const amHost=effHost()===PID;
+  if(G.ph==='wait'){
+    if(!amHost){disarmClose();return}
+    armClose();
+    const n=onlineList().length;
+    const want={estado:'esperando',hostId:PID,anfitrion:S.me,jugadores:n};
+    if(v.estado!==want.estado||v.hostId!==PID||v.anfitrion!==S.me||v.jugadores!==n)
+      FB.update(roomRef,{...want,actividad:FB.serverTimestamp()}).catch(()=>{});
+    return;
+  }
+  disarmClose();
+  if(!amHost)return;
+  const est=G.ph==='end'?'terminada':'jugando';
+  if(v.estado!==est)FB.update(roomRef,{estado:est,actividad:FB.serverTimestamp()}).catch(()=>{});
+}
+setInterval(()=>{if(mode==='online'&&G&&G.ph==='wait'&&isEffHost()&&roomRef)FB.update(roomRef,{actividad:FB.serverTimestamp()}).catch(()=>{})},60000);
+
+let lastPh=null,roomMeta={};
 function onRoomSnap(snap){
   const v=snap.val();
   if(!v||!v.g){if(mode==='online'){toast('La sala ya no existe');leaveAll(true)}return}
+  roomMeta=v;
   PL=v.players||{};
   G=normG(v.g);
   if(!PL[PID]&&meRef&&FB){FB.set(meRef,{n:S.me||'Jugador',on:true,t:FB.serverTimestamp()}).catch(()=>{})}
+  maintain(v);
   if(G.ph==='wait'){
     $('#end').hidden=true;$('#quiz').hidden=true;
     if(lastPh!=='wait'){zoomTo(null);lastVw=undefined}
     lastPh='wait';waitUI();show('wait');renderLobbyHud();return;
   }
-  if(lastPh==='wait'||lastPh===null){if(G.ph==='play'&&lastPh==='wait')toast(`Empieza ${G.pl[G.cur]?G.pl[G.cur].n:''}`)}
+  if(lastPh==='wait'&&G.ph==='play')toast(`Empieza ${G.pl[G.cur]?G.pl[G.cur].n:''}`);
   lastPh=G.ph;
   show(null);render();
 }
@@ -944,6 +1060,7 @@ function waitUI(){
   if(!G)return;
   const list=onlineList(),host=effHost();
   $('#wCode').textContent=code;
+  $('#wSub').textContent=roomMeta.publica?'Sala pública: aparece en la lista y en Partida rápida. También puedes compartir el código.':'Sala privada: solo entran quienes tengan el código o el enlace.';
   $('#wLink').textContent=inviteLink();
   $('#wShare').hidden=!navigator.share;
   $('#wList').innerHTML=list.length?list.map(([id,v],i)=>`<div><span class="dot" style="background:${i<4?COLORS[i]:'#5b6680'}"></span>${esc(String(v.n||'Jugador').slice(0,16))}${id===PID?' (tú)':''}<small>${id===host?'Anfitrión':(i<4?'Listo':'Espectador')}</small></div>`).join(''):'<p class="empty">Conectando…</p>';
@@ -974,9 +1091,11 @@ async function leaveAll(toHome){
   if(unsubRoom)unsubRoom();if(unsubConn)unsubConn();unsubRoom=unsubConn=null;
   code=null;meRef=null;roomRef=null;gRef=null;
   if(f&&mr){
+    try{if(rr)await f.onDisconnect(rr).cancel()}catch(e){}
     try{await f.onDisconnect(mr).cancel()}catch(e){}
+    closeArmed=false;
     try{
-      if(wasWait){await f.remove(mr);const s=await f.get(f.ref(f.db,'rooms/'+c+'/players'));const left=Object.values(s.val()||{}).filter(x=>x&&x.on!==false);if(!left.length)await f.remove(rr)}
+      if(wasWait){await f.remove(mr);const s=await f.get(f.ref(f.db,'salas/'+c+'/players'));const left=Object.values(s.val()||{}).filter(x=>x&&x.on!==false);if(!left.length)await f.remove(rr)}
       else await f.update(mr,{on:false,off:f.serverTimestamp()});
     }catch(e){}
   }
@@ -1003,7 +1122,7 @@ window.addEventListener('pagehide',()=>{if(FB&&meRef)FB.update(meRef,{on:false,o
 </script>
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-import { getDatabase, ref, set, get, update, remove, onValue, onDisconnect, runTransaction, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+import { getDatabase, ref, set, get, update, remove, onValue, onDisconnect, runTransaction, serverTimestamp, query, orderByChild, equalTo } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyAal4RoAPXNf8vk0K-AKd2HBYKTlOXgYmY",
@@ -1018,7 +1137,7 @@ const firebaseConfig = {
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
-window.RF_FB = { app, db, ref, set, get, update, remove, onValue, onDisconnect, runTransaction, serverTimestamp };
+window.RF_FB = { app, db, ref, set, get, update, remove, onValue, onDisconnect, runTransaction, serverTimestamp, query, orderByChild, equalTo };
 window.dispatchEvent(new Event("fb-ready"));
 </script>
 <script>
