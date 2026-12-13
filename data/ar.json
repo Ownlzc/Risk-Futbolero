@@ -1,0 +1,1358 @@
+{
+  "id": "ar",
+  "name": "Liga Argentina",
+  "type": "league",
+  "mapKey": "ar",
+  "clubs": [
+    {
+      "k": "ar",
+      "name": "Boca Juniors",
+      "city": "Buenos Aires",
+      "pts": 3,
+      "col": [
+        "#003F87",
+        "#FDB913"
+      ],
+      "pat": "b",
+      "code": "BOC",
+      "espnId": 5,
+      "lat": -34.6356,
+      "lon": -58.3647,
+      "qs": [
+        [
+          "¿Cuántas Copas Libertadores tiene Boca Juniors?",
+          "6",
+          "5",
+          "7",
+          "4"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico de Boca?",
+          "Martín Palermo",
+          "Roberto Cherro",
+          "Francisco Varallo",
+          "Juan Román Riquelme"
+        ],
+        [
+          "Según la tradición, ¿de dónde salieron los colores azul y oro de Boca?",
+          "De la bandera de un barco sueco",
+          "De la bandera de Italia",
+          "Del escudo de La Boca",
+          "De un club inglés"
+        ],
+        [
+          "¿Qué título ganó Boca el 7 de noviembre de 2026 con un gol agónico ante Defensa y Justicia?",
+          "La Tabla Anual (Campeón de Liga 2026)",
+          "El Torneo Clausura",
+          "La Copa Argentina",
+          "La Supercopa"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "River Plate",
+      "city": "Buenos Aires",
+      "pts": 3,
+      "col": [
+        "#FFFFFF",
+        "#E30613"
+      ],
+      "pat": "d",
+      "code": "RIV",
+      "espnId": 16,
+      "lat": -34.5453,
+      "lon": -58.4498,
+      "qs": [
+        [
+          "¿En qué estadio europeo ganó River la final de la Libertadores 2018 ante Boca?",
+          "Santiago Bernabéu",
+          "Camp Nou",
+          "Wembley",
+          "San Siro"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico de River?",
+          "Ángel Labruna",
+          "Bernabé Ferreyra",
+          "Enzo Francescoli",
+          "Oscar Más"
+        ],
+        [
+          "¿Cuántas Copas Libertadores tiene River Plate?",
+          "4",
+          "3",
+          "5",
+          "6"
+        ],
+        [
+          "¿Qué técnico es el más ganador de la historia de River?",
+          "Marcelo Gallardo",
+          "Ramón Díaz",
+          "Ángel Labruna",
+          "Daniel Passarella"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Racing Club",
+      "city": "Avellaneda",
+      "pts": 3,
+      "col": [
+        "#6CACE4",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "RAC",
+      "espnId": 15,
+      "lat": -34.6677,
+      "lon": -58.3685,
+      "qs": [
+        [
+          "¿Contra quién ganó Racing la Copa Intercontinental de 1967?",
+          "Celtic",
+          "Manchester United",
+          "Milan",
+          "Inter"
+        ],
+        [
+          "¿Cómo se conoce popularmente el estadio de Racing?",
+          "El Cilindro",
+          "La Doble Visera",
+          "El Gasómetro",
+          "La Bombonera"
+        ],
+        [
+          "¿Cuál es el apodo de Racing?",
+          "La Academia",
+          "El Rojo",
+          "El Ciclón",
+          "El Pincha"
+        ],
+        [
+          "¿Qué título internacional ganó Racing en 2024?",
+          "Copa Sudamericana",
+          "Copa Libertadores",
+          "Recopa",
+          "Copa Conmebol"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Independiente",
+      "city": "Avellaneda",
+      "pts": 3,
+      "col": [
+        "#E30613",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "IND",
+      "espnId": 11,
+      "lat": -34.6702,
+      "lon": -58.371,
+      "qs": [
+        [
+          "¿Cuántas Copas Libertadores tiene Independiente, récord del torneo?",
+          "7",
+          "6",
+          "5",
+          "8"
+        ],
+        [
+          "¿Qué apodo le dio a Independiente su récord de Libertadores?",
+          "Rey de Copas",
+          "Rey de América",
+          "El Supercampeón",
+          "El Eterno"
+        ],
+        [
+          "¿Qué ídolo jugó toda su carrera en Independiente?",
+          "Ricardo Bochini",
+          "Daniel Bertoni",
+          "Sergio Agüero",
+          "Diego Forlán"
+        ],
+        [
+          "¿Contra quién ganó Independiente la Copa Sudamericana 2017 en el Maracaná?",
+          "Flamengo",
+          "Fluminense",
+          "Vasco da Gama",
+          "Botafogo"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "San Lorenzo",
+      "city": "Buenos Aires",
+      "pts": 3,
+      "col": [
+        "#003C8F",
+        "#E30613"
+      ],
+      "pat": "v",
+      "code": "SLO",
+      "espnId": 18,
+      "lat": -34.6505,
+      "lon": -58.4402,
+      "qs": [
+        [
+          "¿Contra quién ganó San Lorenzo la Copa Libertadores 2014?",
+          "Nacional (Paraguay)",
+          "Olimpia",
+          "Atlético Nacional",
+          "Bolívar"
+        ],
+        [
+          "¿Qué papa es socio e hincha de San Lorenzo?",
+          "Francisco",
+          "Benedicto XVI",
+          "Juan Pablo II",
+          "León XIV"
+        ],
+        [
+          "¿Cuál es el apodo de San Lorenzo?",
+          "El Ciclón",
+          "El Globo",
+          "El Calamar",
+          "El Pincha"
+        ],
+        [
+          "¿A qué barrio porteño busca volver San Lorenzo con su estadio?",
+          "Boedo",
+          "Flores",
+          "La Boca",
+          "Liniers"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Estudiantes de La Plata",
+      "city": "La Plata",
+      "pts": 2,
+      "col": [
+        "#E30613",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "EST",
+      "espnId": 8,
+      "lat": -34.9145,
+      "lon": -57.9389,
+      "qs": [
+        [
+          "¿Cuántas Copas Libertadores tiene Estudiantes?",
+          "4",
+          "3",
+          "5",
+          "2"
+        ],
+        [
+          "¿Contra quién perdió Estudiantes la final de la Libertadores 2026 en Montevideo?",
+          "Palmeiras",
+          "Flamengo",
+          "Botafogo",
+          "Fluminense"
+        ],
+        [
+          "¿A quién venció Estudiantes por penales en la final del Clausura 2025?",
+          "Racing",
+          "River",
+          "Boca",
+          "Huracán"
+        ],
+        [
+          "¿Qué ídolo y presidente del club es figura máxima del Estudiantes moderno?",
+          "Juan Sebastián Verón",
+          "Mauro Boselli",
+          "José Luis Calderón",
+          "Carlos Bilardo"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Vélez Sarsfield",
+      "city": "Buenos Aires",
+      "pts": 2,
+      "col": [
+        "#FFFFFF",
+        "#0033A0"
+      ],
+      "pat": "s",
+      "code": "VEL",
+      "espnId": 21,
+      "lat": -34.6354,
+      "lon": -58.5206,
+      "qs": [
+        [
+          "¿Contra quién ganó Vélez la Copa Intercontinental 1994?",
+          "Milan",
+          "Real Madrid",
+          "Ajax",
+          "Juventus"
+        ],
+        [
+          "¿Qué arquero paraguayo goleador es ídolo de Vélez?",
+          "José Luis Chilavert",
+          "Justo Villar",
+          "Roberto Fernández",
+          "Aldo Bobadilla"
+        ],
+        [
+          "¿En qué barrio porteño está el estadio José Amalfitani?",
+          "Liniers",
+          "Boedo",
+          "Parque Patricios",
+          "Núñez"
+        ],
+        [
+          "¿Cuál es el apodo de Vélez?",
+          "El Fortín",
+          "El Globo",
+          "La Lepra",
+          "El Taladro"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Newell's Old Boys",
+      "city": "Rosario",
+      "pts": 2,
+      "col": [
+        "#E30613",
+        "#000000"
+      ],
+      "pat": "v",
+      "code": "NOB",
+      "espnId": 14,
+      "lat": -32.9554,
+      "lon": -60.6614,
+      "qs": [
+        [
+          "¿Qué astro mundial se formó en las inferiores de Newell's?",
+          "Lionel Messi",
+          "Ángel Di María",
+          "Diego Maradona",
+          "Gabriel Batistuta"
+        ],
+        [
+          "¿Qué técnico da nombre al estadio de Newell's?",
+          "Marcelo Bielsa",
+          "Gerardo Martino",
+          "José Yudica",
+          "Américo Gallego"
+        ],
+        [
+          "¿Cuál es el apodo de Newell's?",
+          "La Lepra",
+          "El Canalla",
+          "El Tatengue",
+          "El Calamar"
+        ],
+        [
+          "¿Contra qué club disputa Newell's el clásico rosarino?",
+          "Rosario Central",
+          "Unión",
+          "Colón",
+          "Talleres"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Rosario Central",
+      "city": "Rosario",
+      "pts": 2,
+      "col": [
+        "#002D72",
+        "#FDB913"
+      ],
+      "pat": "v",
+      "code": "CEN",
+      "espnId": 17,
+      "lat": -32.9137,
+      "lon": -60.6743,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio de Rosario Central?",
+          "Gigante de Arroyito",
+          "Coloso del Parque",
+          "El Cilindro",
+          "El Fortín"
+        ],
+        [
+          "¿Qué campeón del mundo 2022 volvió a Rosario Central en 2025?",
+          "Ángel Di María",
+          "Lionel Messi",
+          "Ezequiel Lavezzi",
+          "Marco Ruben"
+        ],
+        [
+          "¿Cómo ganó Rosario Central la Liga Argentina 2025?",
+          "Terminando primero en la Tabla Anual",
+          "Ganando el Clausura",
+          "Ganando el Apertura",
+          "Por promedio"
+        ],
+        [
+          "¿Cuál es el apodo de Rosario Central?",
+          "El Canalla",
+          "La Lepra",
+          "El Tatengue",
+          "El Decano"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Huracán",
+      "city": "Buenos Aires",
+      "pts": 2,
+      "col": [
+        "#FFFFFF",
+        "#E30613"
+      ],
+      "pat": "s",
+      "code": "HUR",
+      "espnId": 10,
+      "lat": -34.6436,
+      "lon": -58.3966,
+      "qs": [
+        [
+          "¿Cuál es el apodo de Huracán?",
+          "El Globo",
+          "El Ciclón",
+          "El Fortín",
+          "El Halcón"
+        ],
+        [
+          "¿Qué técnico hizo campeón a Huracán en 1973 antes de dirigir a la Selección?",
+          "César Luis Menotti",
+          "Carlos Bilardo",
+          "Alfio Basile",
+          "Marcelo Bielsa"
+        ],
+        [
+          "¿Contra quién perdió Huracán la final del Torneo Apertura 2025?",
+          "Platense",
+          "Estudiantes",
+          "Racing",
+          "River"
+        ],
+        [
+          "¿En qué barrio porteño juega Huracán?",
+          "Parque Patricios",
+          "Boedo",
+          "Liniers",
+          "Saavedra"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Lanús",
+      "city": "Lanús",
+      "pts": 2,
+      "col": [
+        "#7A1B2C",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "LAN",
+      "espnId": 12,
+      "lat": -34.7189,
+      "lon": -58.3961,
+      "qs": [
+        [
+          "¿De qué color es la camiseta tradicional de Lanús?",
+          "Granate",
+          "Celeste",
+          "Verde",
+          "Negro"
+        ],
+        [
+          "¿Qué título internacional ganó Lanús en 2025?",
+          "Copa Sudamericana",
+          "Copa Libertadores",
+          "Recopa",
+          "Copa Conmebol"
+        ],
+        [
+          "¿Contra quién perdió Lanús la final de la Libertadores 2017?",
+          "Grêmio",
+          "Palmeiras",
+          "Flamengo",
+          "Atlético Mineiro"
+        ],
+        [
+          "¿En qué año ganó Lanús su primer título de liga en Primera?",
+          "2007",
+          "2013",
+          "2016",
+          "1997"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Argentinos Juniors",
+      "city": "Buenos Aires",
+      "pts": 2,
+      "col": [
+        "#E30613",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "ARG",
+      "espnId": 3,
+      "lat": -34.6062,
+      "lon": -58.4741,
+      "qs": [
+        [
+          "¿Con qué apodo se conoce a Argentinos por su cantera?",
+          "El Semillero del Mundo",
+          "La Fábrica",
+          "La Academia",
+          "El Granero"
+        ],
+        [
+          "¿Qué leyenda debutó en Primera con Argentinos en 1976?",
+          "Diego Maradona",
+          "Juan Román Riquelme",
+          "Fernando Redondo",
+          "Lionel Messi"
+        ],
+        [
+          "¿En qué año ganó Argentinos la Copa Libertadores?",
+          "1985",
+          "1984",
+          "1986",
+          "1990"
+        ],
+        [
+          "¿En qué barrio está el estadio Diego Armando Maradona de Argentinos?",
+          "La Paternal",
+          "Villa Crespo",
+          "Floresta",
+          "Caballito"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Talleres",
+      "city": "Córdoba",
+      "pts": 2,
+      "col": [
+        "#003C8F",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "TAL",
+      "espnId": 19,
+      "lat": -31.3689,
+      "lon": -64.2459,
+      "qs": [
+        [
+          "¿Qué título internacional ganó Talleres en 1999?",
+          "Copa Conmebol",
+          "Copa Sudamericana",
+          "Copa Libertadores",
+          "Copa Mercosur"
+        ],
+        [
+          "¿Cuál es el apodo de Talleres?",
+          "La T / El Matador",
+          "El Pirata",
+          "La Gloria",
+          "El Decano"
+        ],
+        [
+          "¿Contra qué club disputa Talleres el clásico cordobés más importante?",
+          "Belgrano",
+          "Instituto",
+          "Racing de Córdoba",
+          "Estudiantes de Río Cuarto"
+        ],
+        [
+          "¿En qué estadio juega Talleres como local?",
+          "Mario Alberto Kempes",
+          "Gigante de Alberdi",
+          "Juan Domingo Perón",
+          "Antonio Candini"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Belgrano",
+      "city": "Córdoba",
+      "pts": 2,
+      "col": [
+        "#6CACE4",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "BEL",
+      "espnId": 4,
+      "lat": -31.411,
+      "lon": -64.2112,
+      "qs": [
+        [
+          "¿A quién venció Belgrano 3-2 en la final del Apertura 2026, su primer título de liga?",
+          "River Plate",
+          "Boca Juniors",
+          "Racing",
+          "Talleres"
+        ],
+        [
+          "¿Cuál es el apodo de Belgrano?",
+          "El Pirata",
+          "El Matador",
+          "La Gloria",
+          "El Ciclón"
+        ],
+        [
+          "¿Cómo se conoce popularmente al estadio de Belgrano?",
+          "Gigante de Alberdi",
+          "Gigante de Arroyito",
+          "Coloso del Parque",
+          "El Bosque"
+        ],
+        [
+          "¿A qué club mandó Belgrano a la B en la promoción de 2011?",
+          "River Plate",
+          "Independiente",
+          "San Lorenzo",
+          "Racing"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Gimnasia La Plata",
+      "city": "La Plata",
+      "pts": 2,
+      "col": [
+        "#FFFFFF",
+        "#002D72"
+      ],
+      "pat": "b",
+      "code": "GLP",
+      "espnId": 9,
+      "lat": -34.912,
+      "lon": -57.968,
+      "qs": [
+        [
+          "¿Qué distinción histórica reivindica Gimnasia La Plata, fundado en 1887?",
+          "Club más antiguo de América",
+          "Primer campeón profesional",
+          "Club con más socios",
+          "Primer club con estadio de cemento"
+        ],
+        [
+          "¿Cuál es el apodo de Gimnasia La Plata?",
+          "El Lobo",
+          "El Pincha",
+          "El Tiburón",
+          "El Taladro"
+        ],
+        [
+          "¿Cómo se conoce el estadio Juan Carmelo Zerillo?",
+          "El Bosque",
+          "El Cilindro",
+          "La Fortaleza",
+          "El Fortín"
+        ],
+        [
+          "¿Contra quién disputa Gimnasia el clásico platense?",
+          "Estudiantes",
+          "Banfield",
+          "Quilmes",
+          "Defensa y Justicia"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Instituto",
+      "city": "Córdoba",
+      "pts": 1,
+      "col": [
+        "#E30613",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "INS",
+      "espnId": 2975,
+      "lat": -31.392,
+      "lon": -64.1897,
+      "qs": [
+        [
+          "¿Qué goleador del Mundial 1978 surgió de Instituto?",
+          "Mario Kempes",
+          "Daniel Passarella",
+          "Leopoldo Luque",
+          "Osvaldo Ardiles"
+        ],
+        [
+          "¿Cuál es el apodo de Instituto?",
+          "La Gloria",
+          "El Pirata",
+          "El Matador",
+          "El León"
+        ],
+        [
+          "¿En qué barrio cordobés está el estadio de Instituto?",
+          "Alta Córdoba",
+          "Alberdi",
+          "Barrio Jardín",
+          "Nueva Córdoba"
+        ],
+        [
+          "¿Con qué otros dos clubes cordobeses comparte Instituto la Primera 2026, además de Estudiantes de Río Cuarto?",
+          "Talleres y Belgrano",
+          "Racing de Córdoba y Talleres",
+          "Belgrano y General Paz Juniors",
+          "Talleres y Atenas"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Defensa y Justicia",
+      "city": "Florencio Varela",
+      "pts": 1,
+      "col": [
+        "#FFD100",
+        "#009639"
+      ],
+      "pat": "s",
+      "code": "DYJ",
+      "espnId": 8950,
+      "lat": -34.8119,
+      "lon": -58.269,
+      "qs": [
+        [
+          "¿Contra quién ganó Defensa y Justicia la Copa Sudamericana 2020?",
+          "Lanús",
+          "Vélez",
+          "Coquimbo",
+          "Bahia"
+        ],
+        [
+          "¿Cuál es el apodo de Defensa y Justicia?",
+          "El Halcón",
+          "El Taladro",
+          "El Granate",
+          "El Tiburón"
+        ],
+        [
+          "¿En qué localidad bonaerense juega Defensa y Justicia?",
+          "Florencio Varela",
+          "Quilmes",
+          "Lanús",
+          "Banfield"
+        ],
+        [
+          "¿A quién venció Defensa en la Recopa Sudamericana 2021?",
+          "Palmeiras",
+          "Flamengo",
+          "River",
+          "Independiente del Valle"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Gimnasia y Esgrima de Mendoza",
+      "city": "Mendoza",
+      "pts": 1,
+      "col": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "pat": "v",
+      "code": "GIM",
+      "espnId": 11972,
+      "lat": -32.8906,
+      "lon": -68.8811,
+      "qs": [
+        [
+          "¿Junto a qué club ascendió Gimnasia de Mendoza para la Liga Profesional 2026?",
+          "Estudiantes de Río Cuarto",
+          "Deportivo Madryn",
+          "San Martín de Tucumán",
+          "Chacarita"
+        ],
+        [
+          "¿Contra qué club disputa Gimnasia de Mendoza el clásico mendocino?",
+          "Independiente Rivadavia",
+          "Godoy Cruz",
+          "San Martín de San Juan",
+          "Huracán Las Heras"
+        ],
+        [
+          "¿Cuál es el apodo de Gimnasia de Mendoza?",
+          "El Lobo",
+          "El Tomba",
+          "La Lepra",
+          "El Bodeguero"
+        ],
+        [
+          "¿En qué provincia juega Gimnasia de Mendoza?",
+          "Mendoza",
+          "San Juan",
+          "San Luis",
+          "Córdoba"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Unión de Santa Fe",
+      "city": "Santa Fe",
+      "pts": 1,
+      "col": [
+        "#E30613",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "UNI",
+      "espnId": 20,
+      "lat": -31.6418,
+      "lon": -60.7175,
+      "qs": [
+        [
+          "¿Cuál es el apodo de Unión?",
+          "El Tatengue",
+          "El Sabalero",
+          "El Canalla",
+          "El Decano"
+        ],
+        [
+          "¿Cómo se llama el estadio de Unión?",
+          "15 de Abril",
+          "Brigadier López",
+          "Gigante de Arroyito",
+          "Monumental José Fierro"
+        ],
+        [
+          "¿Contra qué club disputa Unión el clásico santafesino?",
+          "Colón",
+          "Newell's",
+          "Rosario Central",
+          "Atlético Rafaela"
+        ],
+        [
+          "¿Qué colores tiene Unión?",
+          "Rojo y blanco",
+          "Rojo y negro",
+          "Azul y amarillo",
+          "Verde y blanco"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Platense",
+      "city": "Vicente López",
+      "pts": 1,
+      "col": [
+        "#FFFFFF",
+        "#5C3A21"
+      ],
+      "pat": "b",
+      "code": "PLA",
+      "espnId": 7764,
+      "lat": -34.5303,
+      "lon": -58.4737,
+      "qs": [
+        [
+          "¿A quién venció Platense en la final del Apertura 2025, su primer título?",
+          "Huracán",
+          "River",
+          "Racing",
+          "San Lorenzo"
+        ],
+        [
+          "¿Cuál es el apodo de Platense?",
+          "El Calamar",
+          "El Globo",
+          "El Halcón",
+          "El Tiburón"
+        ],
+        [
+          "¿Qué jugador marcó el gol del título de Platense en 2025?",
+          "Guido Mainero",
+          "Ignacio Schor",
+          "Vicente Taborda",
+          "Ronaldo Martínez"
+        ],
+        [
+          "¿Cuántas temporadas en Primera tuvo que jugar Platense para ganar su primer título?",
+          "78",
+          "68",
+          "60",
+          "90"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Deportivo Riestra",
+      "city": "Buenos Aires",
+      "pts": 1,
+      "col": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "RIE",
+      "espnId": 17702,
+      "lat": -34.656,
+      "lon": -58.447,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio de Deportivo Riestra?",
+          "Guillermo Laza",
+          "Tomás Ducó",
+          "Pedro Bidegain",
+          "José Amalfitani"
+        ],
+        [
+          "¿Cuál es el apodo de Riestra?",
+          "El Malevo",
+          "El Calamar",
+          "El Halcón",
+          "El Globo"
+        ],
+        [
+          "¿En qué zona porteña tiene su sede Riestra?",
+          "Bajo Flores",
+          "Saavedra",
+          "Barracas",
+          "Núñez"
+        ],
+        [
+          "¿Qué colores tiene Deportivo Riestra?",
+          "Negro y blanco",
+          "Rojo y blanco",
+          "Azul y amarillo",
+          "Verde y blanco"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Central Córdoba",
+      "city": "Santiago del Estero",
+      "pts": 1,
+      "col": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "CCO",
+      "espnId": 11989,
+      "lat": -27.7951,
+      "lon": -64.2615,
+      "qs": [
+        [
+          "¿Qué título ganó Central Córdoba en 2024, el primero de su historia?",
+          "Copa Argentina",
+          "Supercopa Argentina",
+          "Copa de la Liga",
+          "Trofeo de Campeones"
+        ],
+        [
+          "¿En qué provincia juega Central Córdoba?",
+          "Santiago del Estero",
+          "Córdoba",
+          "Tucumán",
+          "Catamarca"
+        ],
+        [
+          "¿Cómo se llama el estadio único de Santiago del Estero donde juega Central Córdoba?",
+          "Madre de Ciudades",
+          "Mario Kempes",
+          "Bicentenario",
+          "Ciudad de La Plata"
+        ],
+        [
+          "¿Cuál es el apodo de Central Córdoba?",
+          "El Ferroviario",
+          "El Decano",
+          "El Tiburón",
+          "El Malevo"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Barracas Central",
+      "city": "Buenos Aires",
+      "pts": 1,
+      "col": [
+        "#E30613",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "BAR",
+      "espnId": 10060,
+      "lat": -34.646,
+      "lon": -58.382,
+      "qs": [
+        [
+          "¿Qué presidente de la AFA fue presidente de Barracas Central?",
+          "Claudio 'Chiqui' Tapia",
+          "Julio Grondona",
+          "Luis Segura",
+          "Hugo Moyano"
+        ],
+        [
+          "¿Cuál es el apodo de Barracas Central?",
+          "El Guapo",
+          "El Malevo",
+          "El Globo",
+          "El Calamar"
+        ],
+        [
+          "¿En qué barrio porteño juega Barracas Central?",
+          "Barracas",
+          "Parque Patricios",
+          "La Boca",
+          "Pompeya"
+        ],
+        [
+          "¿Qué nombre lleva el estadio de Barracas Central?",
+          "Claudio Chiqui Tapia",
+          "Guillermo Laza",
+          "Tomás Ducó",
+          "Florencio Sola"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Independiente Rivadavia",
+      "city": "Mendoza",
+      "pts": 1,
+      "col": [
+        "#003C8F",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "IRI",
+      "espnId": 9744,
+      "lat": -32.896,
+      "lon": -68.865,
+      "qs": [
+        [
+          "¿Qué título ganó Independiente Rivadavia en 2025, el primero de su historia en Primera?",
+          "Copa Argentina",
+          "Torneo Apertura",
+          "Supercopa",
+          "Copa de la Liga"
+        ],
+        [
+          "¿Cuál es el apodo de Independiente Rivadavia?",
+          "La Lepra mendocina",
+          "El Lobo",
+          "El Tomba",
+          "El Decano"
+        ],
+        [
+          "¿Cómo se llama el estadio de Independiente Rivadavia?",
+          "Bautista Gargantini",
+          "Malvinas Argentinas",
+          "Víctor Legrotaglie",
+          "Feliciano Gambarte"
+        ],
+        [
+          "¿Con qué club comparte Independiente Rivadavia el clásico mendocino en Primera 2026?",
+          "Gimnasia y Esgrima de Mendoza",
+          "Godoy Cruz",
+          "San Martín de San Juan",
+          "Huracán Las Heras"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Sarmiento",
+      "city": "Junín",
+      "pts": 1,
+      "col": [
+        "#009639",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "SAR",
+      "espnId": 10158,
+      "lat": -34.5847,
+      "lon": -60.9531,
+      "qs": [
+        [
+          "¿En qué ciudad juega Sarmiento?",
+          "Junín",
+          "Pergamino",
+          "Chivilcoy",
+          "Olavarría"
+        ],
+        [
+          "¿Cómo se llama el estadio de Sarmiento?",
+          "Eva Perón",
+          "Juan Domingo Perón",
+          "Florencio Sola",
+          "Alfredo Beranger"
+        ],
+        [
+          "¿De qué color es la camiseta de Sarmiento?",
+          "Verde",
+          "Azul",
+          "Rojo",
+          "Amarillo"
+        ],
+        [
+          "¿En qué provincia está Junín?",
+          "Buenos Aires",
+          "Santa Fe",
+          "Córdoba",
+          "La Pampa"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Tigre",
+      "city": "Victoria",
+      "pts": 1,
+      "col": [
+        "#003C8F",
+        "#E30613"
+      ],
+      "pat": "b",
+      "code": "TIG",
+      "espnId": 7767,
+      "lat": -34.4519,
+      "lon": -58.537,
+      "qs": [
+        [
+          "¿Qué título ganó Tigre en 2019 venciendo a Boca en la final?",
+          "Copa de la Superliga",
+          "Copa Argentina",
+          "Supercopa",
+          "Torneo Inicial"
+        ],
+        [
+          "¿Contra quién jugó Tigre la final de la Copa Sudamericana 2012?",
+          "São Paulo",
+          "Atlético Paranaense",
+          "Universidad de Chile",
+          "Lanús"
+        ],
+        [
+          "¿Cuál es el apodo de Tigre?",
+          "El Matador",
+          "El Halcón",
+          "El Taladro",
+          "El Calamar"
+        ],
+        [
+          "¿En qué localidad está el estadio de Tigre?",
+          "Victoria",
+          "San Fernando",
+          "Tigre centro",
+          "Olivos"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Atlético Tucumán",
+      "city": "San Miguel de Tucumán",
+      "pts": 1,
+      "col": [
+        "#6CACE4",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "ATU",
+      "espnId": 9785,
+      "lat": -26.8137,
+      "lon": -65.2058,
+      "qs": [
+        [
+          "¿Cuál es el apodo de Atlético Tucumán?",
+          "El Decano",
+          "El Santo",
+          "El Ferroviario",
+          "El Lobo"
+        ],
+        [
+          "¿Cómo se llama el estadio de Atlético Tucumán?",
+          "Monumental José Fierro",
+          "La Ciudadela",
+          "Madre de Ciudades",
+          "Gigante de Arroyito"
+        ],
+        [
+          "¿Contra qué club disputa Atlético el clásico tucumano?",
+          "San Martín de Tucumán",
+          "Central Córdoba",
+          "Talleres",
+          "Gimnasia de Jujuy"
+        ],
+        [
+          "¿Qué colores tiene Atlético Tucumán?",
+          "Celeste y blanco",
+          "Rojo y blanco",
+          "Azul y oro",
+          "Verde y blanco"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Banfield",
+      "city": "Banfield",
+      "pts": 1,
+      "col": [
+        "#009639",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "BAN",
+      "espnId": 235,
+      "lat": -34.7461,
+      "lon": -58.391,
+      "qs": [
+        [
+          "¿En qué torneo logró Banfield su único título de liga?",
+          "Apertura 2009",
+          "Clausura 2007",
+          "Apertura 2012",
+          "Inicial 2014"
+        ],
+        [
+          "¿Qué capitán del Inter de Mourinho se formó en Banfield?",
+          "Javier Zanetti",
+          "Esteban Cambiasso",
+          "Walter Samuel",
+          "Diego Milito"
+        ],
+        [
+          "¿Cuál es el apodo de Banfield?",
+          "El Taladro",
+          "El Granate",
+          "El Halcón",
+          "El Lobo"
+        ],
+        [
+          "¿Cómo se llama el estadio de Banfield?",
+          "Florencio Sola",
+          "Ciudad de Lanús",
+          "Norberto Tomaghello",
+          "Eva Perón"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Aldosivi",
+      "city": "Mar del Plata",
+      "pts": 1,
+      "col": [
+        "#009639",
+        "#FFD100"
+      ],
+      "pat": "v",
+      "code": "ALD",
+      "espnId": 9739,
+      "lat": -38.0167,
+      "lon": -57.5833,
+      "qs": [
+        [
+          "¿En qué ciudad juega Aldosivi?",
+          "Mar del Plata",
+          "Bahía Blanca",
+          "Necochea",
+          "Tandil"
+        ],
+        [
+          "¿Cuál es el apodo de Aldosivi?",
+          "El Tiburón",
+          "El Taladro",
+          "El Calamar",
+          "El Halcón"
+        ],
+        [
+          "¿Qué estadio de Aldosivi fue sede del Mundial 1978?",
+          "José María Minella",
+          "Mario Kempes",
+          "Gigante de Arroyito",
+          "José Amalfitani"
+        ],
+        [
+          "¿Qué colores tiene Aldosivi?",
+          "Verde y amarillo",
+          "Rojo y negro",
+          "Azul y blanco",
+          "Celeste y blanco"
+        ]
+      ]
+    },
+    {
+      "k": "ar",
+      "name": "Estudiantes de Río Cuarto",
+      "city": "Río Cuarto",
+      "pts": 1,
+      "col": [
+        "#6CACE4",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "ERC",
+      "espnId": 19685,
+      "lat": -33.118,
+      "lon": -64.348,
+      "qs": [
+        [
+          "¿Después de cuántos años volvió Estudiantes de Río Cuarto a Primera para 2026?",
+          "40",
+          "20",
+          "30",
+          "50"
+        ],
+        [
+          "¿A quién venció Estudiantes de Río Cuarto en la final del Reducido para ascender?",
+          "Deportivo Madryn",
+          "Gimnasia de Mendoza",
+          "San Martín de Tucumán",
+          "Chaco For Ever"
+        ],
+        [
+          "¿Cuál es el apodo de Estudiantes de Río Cuarto?",
+          "El León del Imperio",
+          "El Pirata",
+          "La Gloria",
+          "El Matador"
+        ],
+        [
+          "¿Cómo se llama el estadio de Estudiantes de Río Cuarto?",
+          "Antonio Candini",
+          "Mario Kempes",
+          "Gigante de Alberdi",
+          "Juan Domingo Perón"
+        ]
+      ]
+    }
+  ]
+}
