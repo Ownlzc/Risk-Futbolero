@@ -1,0 +1,908 @@
+{
+  "id": "en",
+  "name": "Premier League",
+  "type": "league",
+  "mapKey": "en",
+  "clubs": [
+    {
+      "k": "en",
+      "name": "Arsenal",
+      "city": "Londres",
+      "pts": 3,
+      "col": [
+        "#EF0107",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "ARS",
+      "espnId": 359,
+      "lat": 51.5549,
+      "lon": -0.1084,
+      "qs": [
+        [
+          "¿Cuántos años esperó el Arsenal para volver a ganar la liga en 2026?",
+          "22",
+          "18",
+          "20",
+          "25"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico del Arsenal?",
+          "Thierry Henry",
+          "Ian Wright",
+          "Robin van Persie",
+          "Dennis Bergkamp"
+        ],
+        [
+          "¿En qué temporada fue campeón invicto el Arsenal de los 'Invencibles'?",
+          "2003-04",
+          "2001-02",
+          "1997-98",
+          "2004-05"
+        ],
+        [
+          "¿Cómo se llama el estadio del Arsenal desde 2006?",
+          "Emirates Stadium",
+          "Highbury",
+          "Etihad Stadium",
+          "Tottenham Hotspur Stadium"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Liverpool",
+      "city": "Liverpool",
+      "pts": 3,
+      "col": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "LIV",
+      "espnId": 364,
+      "lat": 53.4308,
+      "lon": -2.9608,
+      "qs": [
+        [
+          "¿Cuántas Copas de Europa / Champions League tiene el Liverpool?",
+          "6",
+          "5",
+          "7",
+          "4"
+        ],
+        [
+          "¿Qué técnico ganó la Premier League 2024-25 con el Liverpool?",
+          "Arne Slot",
+          "Jürgen Klopp",
+          "Brendan Rodgers",
+          "Rafa Benítez"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico del Liverpool?",
+          "Ian Rush",
+          "Mohamed Salah",
+          "Kenny Dalglish",
+          "Steven Gerrard"
+        ],
+        [
+          "¿Qué himno canta la afición del Liverpool en Anfield?",
+          "You'll Never Walk Alone",
+          "Blue Moon",
+          "Glory Glory Man United",
+          "Hey Jude"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Manchester City",
+      "city": "Mánchester",
+      "pts": 3,
+      "col": [
+        "#6CABDD",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "MCI",
+      "espnId": 382,
+      "lat": 53.4831,
+      "lon": -2.2004,
+      "qs": [
+        [
+          "¿Cuántos puntos sumó el City en la Premier 2017-18, récord histórico?",
+          "100",
+          "98",
+          "95",
+          "102"
+        ],
+        [
+          "¿Contra quién ganó el City su primera Champions League en 2023?",
+          "Inter",
+          "Real Madrid",
+          "Chelsea",
+          "Bayern Múnich"
+        ],
+        [
+          "¿Quién marcó el famoso gol del minuto 93:20 contra QPR en 2012?",
+          "Sergio Agüero",
+          "Edin Džeko",
+          "Mario Balotelli",
+          "Carlos Tévez"
+        ],
+        [
+          "¿Cómo se llama el estadio del Manchester City?",
+          "Etihad Stadium",
+          "Old Trafford",
+          "Maine Road",
+          "Anfield"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Manchester United",
+      "city": "Mánchester",
+      "pts": 3,
+      "col": [
+        "#DA291C",
+        "#000000"
+      ],
+      "pat": "s",
+      "code": "MUN",
+      "espnId": 360,
+      "lat": 53.4631,
+      "lon": -2.2913,
+      "qs": [
+        [
+          "¿Cuántas ligas inglesas tiene el Manchester United?",
+          "20",
+          "19",
+          "18",
+          "21"
+        ],
+        [
+          "¿Cómo se apoda Old Trafford?",
+          "El Teatro de los Sueños",
+          "La Catedral",
+          "El Templo",
+          "La Fortaleza"
+        ],
+        [
+          "¿Contra quién ganó el United la final de la Champions 1999 en el Camp Nou?",
+          "Bayern Múnich",
+          "Juventus",
+          "Barcelona",
+          "Milan"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico del Manchester United?",
+          "Wayne Rooney",
+          "Bobby Charlton",
+          "Cristiano Ronaldo",
+          "Denis Law"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Chelsea",
+      "city": "Londres",
+      "pts": 3,
+      "col": [
+        "#034694",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "CHE",
+      "espnId": 363,
+      "lat": 51.4817,
+      "lon": -0.191,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio del Chelsea?",
+          "Stamford Bridge",
+          "Craven Cottage",
+          "Selhurst Park",
+          "Loftus Road"
+        ],
+        [
+          "¿Contra quién ganó el Chelsea su primera Champions en 2012?",
+          "Bayern Múnich",
+          "Barcelona",
+          "Manchester United",
+          "Liverpool"
+        ],
+        [
+          "¿Contra quién ganó el Chelsea la final del Mundial de Clubes 2025?",
+          "PSG",
+          "Real Madrid",
+          "Flamengo",
+          "Bayern Múnich"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico del Chelsea?",
+          "Frank Lampard",
+          "Didier Drogba",
+          "Bobby Tambling",
+          "Eden Hazard"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Tottenham Hotspur",
+      "city": "Londres",
+      "pts": 3,
+      "col": [
+        "#FFFFFF",
+        "#132257"
+      ],
+      "pat": "s",
+      "code": "TOT",
+      "espnId": 367,
+      "lat": 51.6043,
+      "lon": -0.0664,
+      "qs": [
+        [
+          "¿Contra quién ganó el Tottenham la final de la Europa League 2025?",
+          "Manchester United",
+          "Athletic Club",
+          "Roma",
+          "Chelsea"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico del Tottenham?",
+          "Harry Kane",
+          "Jimmy Greaves",
+          "Son Heung-min",
+          "Gary Lineker"
+        ],
+        [
+          "¿En qué año se inauguró el Tottenham Hotspur Stadium?",
+          "2019",
+          "2017",
+          "2021",
+          "2015"
+        ],
+        [
+          "¿En qué año ganó el Tottenham su última liga inglesa?",
+          "1961",
+          "1951",
+          "1971",
+          "1985"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Newcastle United",
+      "city": "Newcastle",
+      "pts": 2,
+      "col": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "NEW",
+      "espnId": 361,
+      "lat": 54.9756,
+      "lon": -1.6216,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio del Newcastle?",
+          "St James' Park",
+          "Stadium of Light",
+          "Riverside",
+          "Villa Park"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico del Newcastle?",
+          "Alan Shearer",
+          "Jackie Milburn",
+          "Andy Cole",
+          "Les Ferdinand"
+        ],
+        [
+          "¿Qué título ganó el Newcastle en 2025 ante el Liverpool?",
+          "Copa de la Liga (Carabao Cup)",
+          "FA Cup",
+          "Community Shield",
+          "Premier League"
+        ],
+        [
+          "¿Cuál es el apodo del Newcastle?",
+          "The Magpies",
+          "The Toffees",
+          "The Black Cats",
+          "The Cherries"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Aston Villa",
+      "city": "Birmingham",
+      "pts": 2,
+      "col": [
+        "#670E36",
+        "#95BFE5"
+      ],
+      "pat": "s",
+      "code": "AVL",
+      "espnId": 362,
+      "lat": 52.5092,
+      "lon": -1.8848,
+      "qs": [
+        [
+          "¿En qué año ganó el Aston Villa la Copa de Europa?",
+          "1982",
+          "1979",
+          "1985",
+          "1977"
+        ],
+        [
+          "¿Cómo se llama el estadio del Aston Villa?",
+          "Villa Park",
+          "St Andrew's",
+          "The Hawthorns",
+          "Molineux"
+        ],
+        [
+          "¿Qué técnico español llevó al Villa a la Champions 2024-25?",
+          "Unai Emery",
+          "Rafa Benítez",
+          "Mikel Arteta",
+          "Julen Lopetegui"
+        ],
+        [
+          "¿Contra quién ganó el Villa la final de la Copa de Europa 1982?",
+          "Bayern Múnich",
+          "Juventus",
+          "Real Madrid",
+          "Hamburgo"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Everton",
+      "city": "Liverpool",
+      "pts": 2,
+      "col": [
+        "#003399",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "EVE",
+      "espnId": 368,
+      "lat": 53.4247,
+      "lon": -3.0006,
+      "qs": [
+        [
+          "¿Cuántos goles marcó Dixie Dean en la liga 1927-28, récord histórico?",
+          "60",
+          "55",
+          "50",
+          "48"
+        ],
+        [
+          "¿Qué estadio dejó el Everton en 2025 tras más de 130 años?",
+          "Goodison Park",
+          "Anfield",
+          "Bramall Lane",
+          "Ewood Park"
+        ],
+        [
+          "¿Cuál es el apodo del Everton?",
+          "The Toffees",
+          "The Magpies",
+          "The Hammers",
+          "The Saints"
+        ],
+        [
+          "¿Cómo se llama el derbi entre Everton y Liverpool?",
+          "Derbi de Merseyside",
+          "Derbi del Noroeste",
+          "Derbi de Lancashire",
+          "Derbi del Mersey Norte"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Leeds United",
+      "city": "Leeds",
+      "pts": 2,
+      "col": [
+        "#FFFFFF",
+        "#1D428A"
+      ],
+      "pat": "s",
+      "code": "LEE",
+      "espnId": 357,
+      "lat": 53.7778,
+      "lon": -1.5722,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio del Leeds?",
+          "Elland Road",
+          "Hillsborough",
+          "Bramall Lane",
+          "Turf Moor"
+        ],
+        [
+          "¿Qué temporada fue la última liga ganada por el Leeds?",
+          "1991-92",
+          "1973-74",
+          "1968-69",
+          "2000-01"
+        ],
+        [
+          "¿Qué técnico argentino devolvió al Leeds a la Premier en 2020?",
+          "Marcelo Bielsa",
+          "Mauricio Pochettino",
+          "Gerardo Martino",
+          "Jorge Sampaoli"
+        ],
+        [
+          "¿Qué entrenador construyó el gran Leeds de los años 60 y 70?",
+          "Don Revie",
+          "Brian Clough",
+          "Bill Shankly",
+          "Howard Wilkinson"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Nottingham Forest",
+      "city": "Nottingham",
+      "pts": 2,
+      "col": [
+        "#DD0000",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "NFO",
+      "espnId": 393,
+      "lat": 52.9399,
+      "lon": -1.1328,
+      "qs": [
+        [
+          "¿Cuántas Copas de Europa tiene el Nottingham Forest?",
+          "2",
+          "1",
+          "3",
+          "0"
+        ],
+        [
+          "¿Qué técnico llevó al Forest a ser bicampeón de Europa?",
+          "Brian Clough",
+          "Bob Paisley",
+          "Don Revie",
+          "Alf Ramsey"
+        ],
+        [
+          "¿Cómo se llama el estadio del Forest?",
+          "City Ground",
+          "Meadow Lane",
+          "Pride Park",
+          "King Power"
+        ],
+        [
+          "¿En qué años ganó el Forest sus Copas de Europa?",
+          "1979 y 1980",
+          "1980 y 1981",
+          "1978 y 1979",
+          "1977 y 1978"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Sunderland",
+      "city": "Sunderland",
+      "pts": 2,
+      "col": [
+        "#EB172B",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "SUN",
+      "espnId": 366,
+      "lat": 54.9146,
+      "lon": -1.3884,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio del Sunderland?",
+          "Stadium of Light",
+          "St James' Park",
+          "Riverside",
+          "Bramall Lane"
+        ],
+        [
+          "¿Qué consiguió el Sunderland en la Premier 2025-26, su regreso a la máxima categoría?",
+          "Clasificarse a competición europea",
+          "Descender",
+          "Ganar la FA Cup",
+          "Terminar subcampeón"
+        ],
+        [
+          "¿Cuál es el apodo del Sunderland?",
+          "The Black Cats",
+          "The Magpies",
+          "The Tigers",
+          "The Owls"
+        ],
+        [
+          "¿Cómo se llama el derbi entre Sunderland y Newcastle?",
+          "Tyne-Wear",
+          "Derbi del Noreste de Lancashire",
+          "Derbi de Yorkshire",
+          "Derbi de las Midlands"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Brighton & Hove Albion",
+      "city": "Brighton",
+      "pts": 1,
+      "col": [
+        "#0057B8",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "BHA",
+      "espnId": 331,
+      "lat": 50.8616,
+      "lon": -0.0837,
+      "qs": [
+        [
+          "¿Cuál es el apodo del Brighton?",
+          "The Seagulls",
+          "The Bees",
+          "The Cherries",
+          "The Eagles"
+        ],
+        [
+          "¿Cómo se llama el estadio del Brighton?",
+          "Amex Stadium",
+          "Vitality Stadium",
+          "Gtech Community Stadium",
+          "Portman Road"
+        ],
+        [
+          "¿A qué club vendió el Brighton a Moisés Caicedo en 2023 por cifra récord británica?",
+          "Chelsea",
+          "Liverpool",
+          "Arsenal",
+          "Manchester United"
+        ],
+        [
+          "¿En qué temporada debutó el Brighton en la Premier League?",
+          "2017-18",
+          "2015-16",
+          "2019-20",
+          "2012-13"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Brentford",
+      "city": "Londres",
+      "pts": 1,
+      "col": [
+        "#E30613",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "BRE",
+      "espnId": 337,
+      "lat": 51.4907,
+      "lon": -0.2886,
+      "qs": [
+        [
+          "¿Cuál es el apodo del Brentford?",
+          "The Bees",
+          "The Hornets",
+          "The Saints",
+          "The Cottagers"
+        ],
+        [
+          "¿Cómo se llama el estadio del Brentford?",
+          "Gtech Community Stadium",
+          "Griffin Park",
+          "Craven Cottage",
+          "Loftus Road"
+        ],
+        [
+          "¿Cuántos años llevaba el Brentford fuera de la máxima categoría al ascender en 2021?",
+          "74",
+          "50",
+          "61",
+          "38"
+        ],
+        [
+          "¿Qué delantero inglés fue figura del Brentford antes de irse a Arabia en 2024?",
+          "Ivan Toney",
+          "Ollie Watkins",
+          "Dominic Solanke",
+          "Callum Wilson"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "AFC Bournemouth",
+      "city": "Bournemouth",
+      "pts": 1,
+      "col": [
+        "#DA291C",
+        "#000000"
+      ],
+      "pat": "v",
+      "code": "BOU",
+      "espnId": 349,
+      "lat": 50.7352,
+      "lon": -1.8383,
+      "qs": [
+        [
+          "¿Cuál es el apodo del Bournemouth?",
+          "The Cherries",
+          "The Seagulls",
+          "The Saints",
+          "The Bees"
+        ],
+        [
+          "¿Cómo se llama el estadio del Bournemouth?",
+          "Vitality Stadium",
+          "Amex Stadium",
+          "St Mary's",
+          "Portman Road"
+        ],
+        [
+          "¿Qué técnico llevó al Bournemouth a su primera Premier en 2015?",
+          "Eddie Howe",
+          "Sean Dyche",
+          "Gary O'Neil",
+          "Scott Parker"
+        ],
+        [
+          "¿Qué técnico español dirige al Bournemouth desde 2023?",
+          "Andoni Iraola",
+          "Unai Emery",
+          "Marcelino",
+          "Julen Lopetegui"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Fulham",
+      "city": "Londres",
+      "pts": 1,
+      "col": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "pat": "s",
+      "code": "FUL",
+      "espnId": 370,
+      "lat": 51.4749,
+      "lon": -0.2217,
+      "qs": [
+        [
+          "¿A orillas de qué río está Craven Cottage?",
+          "Támesis",
+          "Mersey",
+          "Tyne",
+          "Severn"
+        ],
+        [
+          "¿Contra quién perdió el Fulham la final de la Europa League 2010?",
+          "Atlético de Madrid",
+          "Sevilla",
+          "Porto",
+          "Shakhtar"
+        ],
+        [
+          "¿Cuál es el apodo del Fulham?",
+          "The Cottagers",
+          "The Hammers",
+          "The Eagles",
+          "The Toffees"
+        ],
+        [
+          "¿Qué empresario egipcio fue dueño del Fulham y de Harrods?",
+          "Mohamed Al-Fayed",
+          "Shahid Khan",
+          "Mansour bin Zayed",
+          "Assem Allam"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Crystal Palace",
+      "city": "Londres",
+      "pts": 1,
+      "col": [
+        "#1B458F",
+        "#C4122E"
+      ],
+      "pat": "v",
+      "code": "CRY",
+      "espnId": 384,
+      "lat": 51.3983,
+      "lon": -0.0855,
+      "qs": [
+        [
+          "¿Qué título ganó el Crystal Palace en 2025, el primero grande de su historia?",
+          "FA Cup",
+          "Copa de la Liga",
+          "Europa League",
+          "Conference League"
+        ],
+        [
+          "¿A quién venció el Palace en la final de la FA Cup 2025?",
+          "Manchester City",
+          "Liverpool",
+          "Chelsea",
+          "Manchester United"
+        ],
+        [
+          "¿Cómo se llama el estadio del Crystal Palace?",
+          "Selhurst Park",
+          "The Den",
+          "The Valley",
+          "Craven Cottage"
+        ],
+        [
+          "¿Cuál es el apodo del Crystal Palace?",
+          "The Eagles",
+          "The Seagulls",
+          "The Hornets",
+          "The Lions"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Coventry City",
+      "city": "Coventry",
+      "pts": 1,
+      "col": [
+        "#6CB4EE",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "COV",
+      "espnId": 388,
+      "lat": 52.4481,
+      "lon": -1.4956,
+      "qs": [
+        [
+          "¿Qué técnico llevó al Coventry al ascenso como campeón en 2025-26?",
+          "Frank Lampard",
+          "Mark Robins",
+          "Steven Gerrard",
+          "Wayne Rooney"
+        ],
+        [
+          "¿Cuál es el apodo del Coventry?",
+          "Sky Blues",
+          "Tigers",
+          "Bees",
+          "Blades"
+        ],
+        [
+          "¿En qué año ganó el Coventry su única FA Cup?",
+          "1987",
+          "1973",
+          "1991",
+          "1981"
+        ],
+        [
+          "¿En qué posición del Championship 2025-26 ascendió el Coventry?",
+          "1.º",
+          "2.º",
+          "3.º",
+          "6.º (playoffs)"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Hull City",
+      "city": "Hull",
+      "pts": 1,
+      "col": [
+        "#F5A12D",
+        "#000000"
+      ],
+      "pat": "s",
+      "code": "HUL",
+      "espnId": 306,
+      "lat": 53.7462,
+      "lon": -0.3678,
+      "qs": [
+        [
+          "¿Cuál es el apodo del Hull City?",
+          "The Tigers",
+          "The Black Cats",
+          "The Owls",
+          "The Blades"
+        ],
+        [
+          "¿En qué posición terminó el Hull el Championship 2025-26 antes de ascender por playoffs?",
+          "6.º",
+          "3.º",
+          "4.º",
+          "5.º"
+        ],
+        [
+          "¿Contra quién perdió el Hull la final de la FA Cup 2014?",
+          "Arsenal",
+          "Chelsea",
+          "Manchester City",
+          "Wigan"
+        ],
+        [
+          "¿En qué temporada había jugado el Hull por última vez en la Premier antes de 2026-27?",
+          "2016-17",
+          "2014-15",
+          "2009-10",
+          "2018-19"
+        ]
+      ]
+    },
+    {
+      "k": "en",
+      "name": "Ipswich Town",
+      "city": "Ipswich",
+      "pts": 1,
+      "col": [
+        "#0033A0",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "IPS",
+      "espnId": 373,
+      "lat": 52.055,
+      "lon": 1.1447,
+      "qs": [
+        [
+          "¿Qué técnico hizo campeón de liga al Ipswich en 1961-62 y luego ganó el Mundial con Inglaterra?",
+          "Alf Ramsey",
+          "Bobby Robson",
+          "Bill Shankly",
+          "Brian Clough"
+        ],
+        [
+          "¿Qué título europeo ganó el Ipswich en 1981?",
+          "Copa UEFA",
+          "Recopa",
+          "Copa de Europa",
+          "Supercopa"
+        ],
+        [
+          "¿Cómo se llama el estadio del Ipswich?",
+          "Portman Road",
+          "Carrow Road",
+          "Fratton Park",
+          "Vicarage Road"
+        ],
+        [
+          "¿Cuál es el apodo del Ipswich?",
+          "The Tractor Boys",
+          "The Canaries",
+          "The Cherries",
+          "The Saints"
+        ]
+      ]
+    }
+  ]
+}
