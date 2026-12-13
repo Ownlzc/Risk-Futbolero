@@ -1,0 +1,818 @@
+{
+  "id": "mx",
+  "name": "Liga MX",
+  "type": "league",
+  "mapKey": "mx",
+  "clubs": [
+    {
+      "k": "mx",
+      "name": "América",
+      "city": "Ciudad de México",
+      "pts": 3,
+      "col": [
+        "#FFD200",
+        "#002D72"
+      ],
+      "pat": "s",
+      "code": "AME",
+      "espnId": 227,
+      "lat": 19.3029,
+      "lon": -99.1505,
+      "qs": [
+        [
+          "¿Cuántos títulos de liga tiene el Club América?",
+          "16",
+          "15",
+          "14",
+          "13"
+        ],
+        [
+          "¿Qué logro inédito en torneos cortos completó el América en el Apertura 2024?",
+          "Tricampeonato",
+          "Bicampeonato",
+          "Campeón invicto",
+          "Doblete con Copa MX"
+        ],
+        [
+          "¿Qué ídolo del América hizo famosa la 'Cuauhtemiña'?",
+          "Cuauhtémoc Blanco",
+          "Zague",
+          "Carlos Reinoso",
+          "Cristóbal Ortega"
+        ],
+        [
+          "¿En qué año se fundó el Club América?",
+          "1916",
+          "1906",
+          "1927",
+          "1901"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Guadalajara",
+      "city": "Zapopan",
+      "pts": 3,
+      "col": [
+        "#CD1041",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "GDL",
+      "espnId": 219,
+      "lat": 20.6819,
+      "lon": -103.4625,
+      "qs": [
+        [
+          "¿Qué política distingue históricamente a Chivas?",
+          "Solo juegan futbolistas mexicanos",
+          "Solo juegan canteranos",
+          "No ficha porteros extranjeros",
+          "Solo técnicos mexicanos"
+        ],
+        [
+          "¿Cómo se llama el estadio de Chivas en Zapopan?",
+          "Estadio Akron",
+          "Estadio Jalisco",
+          "Estadio 3 de Marzo",
+          "Estadio Corona"
+        ],
+        [
+          "¿En qué año ganó Chivas el Clausura que fue su último título de liga antes de 2026?",
+          "2017",
+          "2006",
+          "2015",
+          "2012"
+        ],
+        [
+          "¿Qué apodo recibe Chivas?",
+          "El Rebaño Sagrado",
+          "La Máquina",
+          "La Pandilla",
+          "La Academia"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Cruz Azul",
+      "city": "Ciudad de México",
+      "pts": 3,
+      "col": [
+        "#0047AB",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "CAZ",
+      "espnId": 218,
+      "lat": 19.3029,
+      "lon": -99.1505,
+      "qs": [
+        [
+          "¿A qué equipo venció Cruz Azul en la final del Clausura 2026 para ganar 'La Décima'?",
+          "Pumas",
+          "Toluca",
+          "América",
+          "Tigres"
+        ],
+        [
+          "¿En qué año ganó Cruz Azul 'La Novena'?",
+          "2021",
+          "2018",
+          "1997",
+          "2013"
+        ],
+        [
+          "¿En qué localidad de Hidalgo nació el Cruz Azul?",
+          "Jasso",
+          "Pachuca",
+          "Tula",
+          "Tulancingo"
+        ],
+        [
+          "¿A quién venció Cruz Azul en el Campeón de Campeones 2026?",
+          "Toluca",
+          "América",
+          "Monterrey",
+          "Pachuca"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Pumas UNAM",
+      "city": "Ciudad de México",
+      "pts": 3,
+      "col": [
+        "#002B5C",
+        "#C5A253"
+      ],
+      "pat": "s",
+      "code": "PUM",
+      "espnId": 233,
+      "lat": 19.3319,
+      "lon": -99.1923,
+      "qs": [
+        [
+          "¿Qué Juegos Olímpicos se inauguraron en el Estadio Olímpico Universitario?",
+          "México 1968",
+          "México 1970",
+          "Ciudad de México 1955",
+          "Los Ángeles 1984"
+        ],
+        [
+          "¿Qué goleador surgido de Pumas brilló después en el Real Madrid?",
+          "Hugo Sánchez",
+          "Luis García",
+          "Manuel Negrete",
+          "Jorge Campos"
+        ],
+        [
+          "¿Cuántos títulos de liga tiene Pumas?",
+          "7",
+          "5",
+          "9",
+          "4"
+        ],
+        [
+          "¿Ante quién perdió Pumas la final del Clausura 2026?",
+          "Cruz Azul",
+          "América",
+          "Toluca",
+          "Tigres"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Toluca",
+      "city": "Toluca",
+      "pts": 3,
+      "col": [
+        "#D50032",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "TOL",
+      "espnId": 223,
+      "lat": 19.2876,
+      "lon": -99.6667,
+      "qs": [
+        [
+          "¿Cómo se llama el estadio del Toluca?",
+          "Nemesio Díez",
+          "Alfonso Lastras",
+          "Cuauhtémoc",
+          "Victoria"
+        ],
+        [
+          "¿A quién venció Toluca en penales (9-8) en la final del Apertura 2025 para ser bicampeón?",
+          "Tigres",
+          "América",
+          "Cruz Azul",
+          "Monterrey"
+        ],
+        [
+          "¿Cuántos títulos de liga tiene Toluca?",
+          "12",
+          "11",
+          "10",
+          "13"
+        ],
+        [
+          "¿Cuál es el apodo del Toluca?",
+          "Diablos Rojos",
+          "Rayos",
+          "Tuzos",
+          "Xolos"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Tigres UANL",
+      "city": "San Nicolás de los Garza",
+      "pts": 3,
+      "col": [
+        "#FDB913",
+        "#003DA5"
+      ],
+      "pat": "s",
+      "code": "TIG",
+      "espnId": 232,
+      "lat": 25.7225,
+      "lon": -100.3118,
+      "qs": [
+        [
+          "¿Qué delantero francés es el máximo goleador histórico de Tigres?",
+          "André-Pierre Gignac",
+          "Olivier Giroud",
+          "Florian Thauvin",
+          "Kevin Gameiro"
+        ],
+        [
+          "¿Cómo apodan al Estadio Universitario de Tigres?",
+          "El Volcán",
+          "El Gigante de Acero",
+          "La Bombonera",
+          "El Coloso de Santa Úrsula"
+        ],
+        [
+          "¿Contra qué club perdió Tigres la final del Mundial de Clubes 2020?",
+          "Bayern Múnich",
+          "Real Madrid",
+          "Liverpool",
+          "Chelsea"
+        ],
+        [
+          "¿Cuántos títulos de liga tiene Tigres?",
+          "8",
+          "7",
+          "6",
+          "9"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Monterrey",
+      "city": "Guadalupe",
+      "pts": 3,
+      "col": [
+        "#002F6C",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "MTY",
+      "espnId": 220,
+      "lat": 25.669,
+      "lon": -100.2445,
+      "qs": [
+        [
+          "¿Cómo apodan al Estadio BBVA?",
+          "El Gigante de Acero",
+          "El Volcán",
+          "El Coloso",
+          "El Templo del Futbol"
+        ],
+        [
+          "¿Cuántas Concacaf Champions tiene Monterrey?",
+          "5",
+          "3",
+          "4",
+          "2"
+        ],
+        [
+          "¿Qué campeón del mundo con España jugó en Rayados en 2025?",
+          "Sergio Ramos",
+          "Gerard Piqué",
+          "Andrés Iniesta",
+          "Sergio Busquets"
+        ],
+        [
+          "¿Cómo se llama el clásico entre Monterrey y Tigres?",
+          "Clásico Regio",
+          "Clásico Joven",
+          "Clásico Tapatío",
+          "Clásico del Norte"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Atlas",
+      "city": "Guadalajara",
+      "pts": 2,
+      "col": [
+        "#D50032",
+        "#000000"
+      ],
+      "pat": "v",
+      "code": "ATS",
+      "espnId": 216,
+      "lat": 20.705,
+      "lon": -103.328,
+      "qs": [
+        [
+          "¿Cuántos años esperó Atlas para volver a ser campeón en el Apertura 2021?",
+          "70",
+          "50",
+          "45",
+          "60"
+        ],
+        [
+          "¿Cuál es el apodo de Atlas por su tradición formadora?",
+          "La Academia",
+          "La Máquina",
+          "La Pandilla",
+          "La Franja"
+        ],
+        [
+          "¿En qué estadio juega Atlas como local?",
+          "Estadio Jalisco",
+          "Estadio Akron",
+          "Estadio 3 de Marzo",
+          "Estadio Corona"
+        ],
+        [
+          "¿Qué capitán histórico del Barcelona y de México salió de Atlas?",
+          "Rafael Márquez",
+          "Pável Pardo",
+          "Andrés Guardado",
+          "Jared Borgetti"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "León",
+      "city": "León",
+      "pts": 2,
+      "col": [
+        "#006847",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "LEO",
+      "espnId": 228,
+      "lat": 21.1149,
+      "lon": -101.658,
+      "qs": [
+        [
+          "¿Con qué nombre se conoce popularmente al Estadio León?",
+          "Nou Camp",
+          "El Volcán",
+          "La Fiera",
+          "El Coloso del Bajío"
+        ],
+        [
+          "¿En qué año ganó León la Concacaf Champions League?",
+          "2023",
+          "2020",
+          "2014",
+          "2019"
+        ],
+        [
+          "¿Qué estrella colombiana jugó en León en 2025?",
+          "James Rodríguez",
+          "Radamel Falcao",
+          "Juan Fernando Quintero",
+          "Duván Zapata"
+        ],
+        [
+          "¿Cuál es el apodo del León?",
+          "La Fiera",
+          "Los Tuzos",
+          "Los Gallos",
+          "Los Bravos"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Pachuca",
+      "city": "Pachuca",
+      "pts": 2,
+      "col": [
+        "#004B93",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "PAC",
+      "espnId": 234,
+      "lat": 20.1039,
+      "lon": -98.7562,
+      "qs": [
+        [
+          "¿Qué torneo de la CONMEBOL ganó Pachuca en 2006?",
+          "Copa Sudamericana",
+          "Copa Libertadores",
+          "Recopa Sudamericana",
+          "Copa Merconorte"
+        ],
+        [
+          "¿Cuál es el apodo del Pachuca?",
+          "Los Tuzos",
+          "Los Camoteros",
+          "Los Gallos",
+          "Los Potros"
+        ],
+        [
+          "¿Contra quién perdió Pachuca la final de la Copa Intercontinental de la FIFA 2024?",
+          "Real Madrid",
+          "Manchester City",
+          "Botafogo",
+          "Al Ahly"
+        ],
+        [
+          "¿Qué año de fundación reivindica Pachuca como el club más antiguo de México?",
+          "1901",
+          "1895",
+          "1906",
+          "1910"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Santos Laguna",
+      "city": "Torreón",
+      "pts": 2,
+      "col": [
+        "#00843D",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "SAN",
+      "espnId": 225,
+      "lat": 25.6283,
+      "lon": -103.379,
+      "qs": [
+        [
+          "¿Cuál es el apodo de Santos Laguna?",
+          "Guerreros",
+          "Rayados",
+          "Bravos",
+          "Gallos"
+        ],
+        [
+          "¿Cuántos títulos de liga tiene Santos?",
+          "6",
+          "4",
+          "5",
+          "7"
+        ],
+        [
+          "¿Quién es el máximo goleador histórico de Santos Laguna?",
+          "Jared Borgetti",
+          "Oribe Peralta",
+          "Christian Benítez",
+          "Julio Furch"
+        ],
+        [
+          "¿Contra quién ganó Santos la final del Clausura 2015?",
+          "Querétaro",
+          "Toluca",
+          "Monterrey",
+          "Pachuca"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Atlante",
+      "city": "Ciudad de México",
+      "pts": 2,
+      "col": [
+        "#003DA5",
+        "#C8102E"
+      ],
+      "pat": "v",
+      "code": "ATE",
+      "espnId": 226,
+      "lat": 19.3029,
+      "lon": -99.1505,
+      "qs": [
+        [
+          "¿Qué técnico dirigió al Atlante en su regreso a Primera en el Apertura 2026?",
+          "Miguel Herrera",
+          "Ricardo La Volpe",
+          "José Guadalupe Cruz",
+          "Javier Aguirre"
+        ],
+        [
+          "¿Cuál es el apodo del Atlante?",
+          "Potros de Hierro",
+          "Diablos Rojos",
+          "Gallos Blancos",
+          "Rayos"
+        ],
+        [
+          "¿Cuántos años estuvo Atlante fuera de Primera antes de volver en 2026?",
+          "12",
+          "8",
+          "10",
+          "15"
+        ],
+        [
+          "¿Qué estadio comparte Atlante con América y Cruz Azul desde 2026?",
+          "Estadio Banorte",
+          "Estadio Olímpico Universitario",
+          "Estadio Ciudad de los Deportes",
+          "Estadio Azul"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Necaxa",
+      "city": "Aguascalientes",
+      "pts": 2,
+      "col": [
+        "#D50032",
+        "#FFFFFF"
+      ],
+      "pat": "v",
+      "code": "NEC",
+      "espnId": 229,
+      "lat": 21.8807,
+      "lon": -102.2754,
+      "qs": [
+        [
+          "¿Cuál es el apodo del Necaxa?",
+          "Rayos",
+          "Tuzos",
+          "Xolos",
+          "Zorros"
+        ],
+        [
+          "¿Qué actores de Hollywood se volvieron accionistas del Necaxa?",
+          "Ryan Reynolds y Rob McElhenney",
+          "Will Ferrell y Jack Black",
+          "Dwayne Johnson y Kevin Hart",
+          "Matt Damon y Ben Affleck"
+        ],
+        [
+          "¿Cuál es el estadio del Necaxa en Aguascalientes?",
+          "Estadio Victoria",
+          "Estadio Corregidora",
+          "Estadio Hidalgo",
+          "Estadio Caliente"
+        ],
+        [
+          "¿Cuántos títulos de liga ganó Necaxa en la década de 1990?",
+          "3",
+          "2",
+          "1",
+          "4"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Puebla",
+      "city": "Puebla",
+      "pts": 2,
+      "col": [
+        "#FFFFFF",
+        "#002B7F"
+      ],
+      "pat": "d",
+      "code": "PUE",
+      "espnId": 231,
+      "lat": 19.0802,
+      "lon": -98.2124,
+      "qs": [
+        [
+          "¿Cómo se conoce al Puebla por el diseño de su camiseta?",
+          "La Franja",
+          "La Máquina",
+          "La Academia",
+          "La Pandilla"
+        ],
+        [
+          "¿Cómo se llama el estadio del Puebla?",
+          "Estadio Cuauhtémoc",
+          "Estadio Hidalgo",
+          "Estadio Victoria",
+          "Estadio Corregidora"
+        ],
+        [
+          "¿Cuántos títulos de liga tiene el Puebla?",
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        [
+          "¿Cuál es el apodo popular de la afición poblana y del club?",
+          "Camoteros",
+          "Panzas Verdes",
+          "Tuneros",
+          "Bravos"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Tijuana",
+      "city": "Tijuana",
+      "pts": 1,
+      "col": [
+        "#C8102E",
+        "#000000"
+      ],
+      "pat": "v",
+      "code": "TIJ",
+      "espnId": 10125,
+      "lat": 32.5072,
+      "lon": -116.9969,
+      "qs": [
+        [
+          "¿Cuál es el apodo del Club Tijuana?",
+          "Xolos",
+          "Bravos",
+          "Gallos",
+          "Potros"
+        ],
+        [
+          "¿En qué torneo ganó Tijuana su único título de liga?",
+          "Apertura 2012",
+          "Clausura 2014",
+          "Apertura 2016",
+          "Clausura 2011"
+        ],
+        [
+          "¿A quién venció Tijuana en la final del Apertura 2012?",
+          "Toluca",
+          "Monterrey",
+          "León",
+          "Santos"
+        ],
+        [
+          "¿Cómo se llama el estadio de Tijuana?",
+          "Estadio Caliente",
+          "Estadio Corona",
+          "Estadio Victoria",
+          "Estadio Hidalgo"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Atlético de San Luis",
+      "city": "San Luis Potosí",
+      "pts": 1,
+      "col": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "pat": "s",
+      "code": "ASL",
+      "espnId": 15720,
+      "lat": 22.1366,
+      "lon": -100.958,
+      "qs": [
+        [
+          "¿Con qué club europeo está vinculado el Atlético de San Luis?",
+          "Atlético de Madrid",
+          "Atlético de Bilbao",
+          "Benfica",
+          "Sevilla"
+        ],
+        [
+          "¿Cómo se llama el estadio del Atlético de San Luis?",
+          "Alfonso Lastras",
+          "Nemesio Díez",
+          "Cuauhtémoc",
+          "Olímpico Benito Juárez"
+        ],
+        [
+          "¿En qué año ascendió el Atlético de San Luis a Primera División?",
+          "2019",
+          "2015",
+          "2017",
+          "2021"
+        ],
+        [
+          "¿Cuál es un apodo tradicional del Atlético de San Luis?",
+          "Tuneros",
+          "Camoteros",
+          "Rayos",
+          "Zorros"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "Querétaro",
+      "city": "Querétaro",
+      "pts": 1,
+      "col": [
+        "#0047AB",
+        "#000000"
+      ],
+      "pat": "v",
+      "code": "QRO",
+      "espnId": 222,
+      "lat": 20.5778,
+      "lon": -100.4167,
+      "qs": [
+        [
+          "¿Qué astro brasileño jugó en Querétaro en 2014-15?",
+          "Ronaldinho",
+          "Rivaldo",
+          "Kaká",
+          "Adriano"
+        ],
+        [
+          "¿Cuál es el apodo del Querétaro?",
+          "Gallos Blancos",
+          "Tuzos",
+          "Xolos",
+          "Bravos"
+        ],
+        [
+          "¿Cómo se llama el estadio del Querétaro, sede del Mundial 1986?",
+          "Estadio Corregidora",
+          "Estadio Cuauhtémoc",
+          "Estadio León",
+          "Estadio Jalisco"
+        ],
+        [
+          "¿Contra quién perdió Querétaro la final del Clausura 2015?",
+          "Santos",
+          "Tigres",
+          "América",
+          "León"
+        ]
+      ]
+    },
+    {
+      "k": "mx",
+      "name": "FC Juárez",
+      "city": "Ciudad Juárez",
+      "pts": 1,
+      "col": [
+        "#00A859",
+        "#000000"
+      ],
+      "pat": "s",
+      "code": "JUA",
+      "espnId": 17851,
+      "lat": 31.7357,
+      "lon": -106.429,
+      "qs": [
+        [
+          "¿Cuál es el apodo del FC Juárez?",
+          "Bravos",
+          "Xolos",
+          "Potros",
+          "Rayos"
+        ],
+        [
+          "¿Cómo se llama el estadio del FC Juárez?",
+          "Estadio Olímpico Benito Juárez",
+          "Estadio Caliente",
+          "Estadio Alfonso Lastras",
+          "Estadio Victoria"
+        ],
+        [
+          "¿En qué año se fundó el FC Juárez?",
+          "2015",
+          "2008",
+          "2019",
+          "2012"
+        ],
+        [
+          "¿En qué año llegó el FC Juárez a la Primera División?",
+          "2019",
+          "2015",
+          "2021",
+          "2017"
+        ]
+      ]
+    }
+  ]
+}
