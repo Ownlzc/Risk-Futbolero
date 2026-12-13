@@ -205,7 +205,7 @@ background:radial-gradient(ellipse 60% 45% at 50% 0%,rgba(18,181,242,.35),transp
 .club:hover:not(:disabled){border-color:var(--blue)}
 .club.own{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--card))}
 .club svg,.club .bd{width:44px;height:53px;flex:none}
-.bd{object-fit:contain;display:block}
+.bd{object-fit:contain;display:block;background:none;border:0}
 .chip,.club,.op,.roomi,.mode,.seg{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .club div{flex:1}
 .club b{display:block;font-size:17px;line-height:1.2}
@@ -470,75 +470,104 @@ function crest(c){
 }
 const crestSvg=c=>`<svg viewBox="0 0 60 72" aria-hidden="true">${crest(c)}</svg>`;
 
-/* ===== Escudos reales desde TheSportsDB =====
-   Nombre exacto en inglés de cada club en TheSportsDB (se prueban en orden). */
-const API_Q={
-BOC:['Boca Juniors'],RIV:['River Plate'],IND:['Independiente','CA Independiente'],RAC:['Racing Club'],SLO:['San Lorenzo'],
-AME:['Club America','America'],GDL:['Guadalajara','Chivas Guadalajara'],CAZ:['Cruz Azul'],PUM:['Pumas UNAM','UNAM'],TIG:['Tigres UANL','Tigres'],MTY:['Monterrey','CF Monterrey'],
-FLA:['Flamengo'],PAL:['Palmeiras'],COR:['Corinthians'],SAO:['Sao Paulo'],SAN:['Santos'],GRE:['Gremio'],
-RMA:['Real Madrid'],BAR:['Barcelona'],ATM:['Atletico Madrid'],SEV:['Sevilla'],ATH:['Athletic Bilbao','Athletic Club'],
-BAY:['Bayern Munich'],BVB:['Borussia Dortmund','Dortmund'],B04:['Bayer Leverkusen','Leverkusen'],SGE:['Eintracht Frankfurt'],
-JUV:['Juventus'],MIL:['AC Milan','Milan'],INT:['Inter Milan','Inter'],ROM:['AS Roma','Roma'],NAP:['Napoli'],
-MUN:['Manchester United'],LIV:['Liverpool'],ARS:['Arsenal'],CHE:['Chelsea'],MCI:['Manchester City'],TOT:['Tottenham Hotspur','Tottenham'],
-SLB:['Benfica'],FCP:['FC Porto','Porto'],SCP:['Sporting CP','Sporting Lisbon']};
-const API_COUNTRY={ar:'Argentina',mx:'Mexico',br:'Brazil',es:'Spain',de:'Germany',it:'Italy',en:'England',pt:'Portugal'};
-const BKEY='escudos_v2',DAY=864e5;
-let BC={};
-try{const raw=JSON.parse(localStorage.getItem(BKEY)||'{}')||{};for(const k in raw)if(raw[k]&&typeof raw[k].u==='string'&&/^https:\/\//.test(raw[k].u))BC[k]=raw[k]}catch(e){BC={}}
-const saveBC=()=>{try{localStorage.setItem(BKEY,JSON.stringify(BC))}catch(e){}};
-const BOK={},BFAIL={};
+/* ===== Escudos reales desde la API pública de ESPN ===== */
+const DAY=864e5;
+/* Ligas de ESPN donde juega cada país del juego (bra.2 como respaldo por ascensos/descensos) */
+const ESPN_LEAGUES={ar:['arg.1'],mx:['mex.1'],br:['bra.1','bra.2'],es:['esp.1'],en:['eng.1'],it:['ita.1'],de:['ger.1'],pt:['por.1']};
+/* Alias de nombres cortos → nombre como lo escribe ESPN */
+const ESPN_ALIAS={
+'barca':'barcelona','fc barcelona':'barcelona','psg':'paris saint germain','paris sg':'paris saint germain',
+'man city':'manchester city','man utd':'manchester united','man united':'manchester united',
+'inter':'internazionale','inter milan':'internazionale','inter de milan':'internazionale',
+'atletico':'atletico madrid','atletico de madrid':'atletico madrid','atleti':'atletico madrid',
+'bayern':'bayern munich','bayern munchen':'bayern munich','fc bayern':'bayern munich',
+'spurs':'tottenham hotspur','tottenham':'tottenham hotspur','bvb':'borussia dortmund','dortmund':'borussia dortmund',
+'leverkusen':'bayer leverkusen','frankfurt':'eintracht frankfurt','juve':'juventus','milan':'ac milan','roma':'as roma',
+'athletic bilbao':'athletic club','porto':'fc porto','sporting':'sporting cp','sporting lisbon':'sporting cp',
+'club america':'america','chivas':'guadalajara','cd guadalajara':'guadalajara','pumas':'pumas unam','unam':'pumas unam',
+'tigres':'tigres uanl','cf monterrey':'monterrey','rayados':'monterrey','gremio':'gremio','sao paulo':'sao paulo'};
+/* Nombres de búsqueda por club del juego (por sigla) */
+const CLUB_NAMES={
+BOC:['Boca Juniors'],RIV:['River Plate'],IND:['Independiente'],RAC:['Racing Club','Racing'],SLO:['San Lorenzo'],
+AME:['América','Club América'],GDL:['Guadalajara','Chivas'],CAZ:['Cruz Azul'],PUM:['Pumas UNAM','UNAM'],TIG:['Tigres UANL','Tigres'],MTY:['Monterrey'],
+FLA:['Flamengo'],PAL:['Palmeiras'],COR:['Corinthians'],SAO:['São Paulo'],SAN:['Santos'],GRE:['Grêmio'],
+RMA:['Real Madrid'],BAR:['Barça','Barcelona'],ATM:['Atlético','Atletico Madrid'],SEV:['Sevilla'],ATH:['Athletic Club','Athletic Bilbao'],
+BAY:['Bayern Munich','Bayern'],BVB:['Borussia Dortmund'],B04:['Bayer Leverkusen'],SGE:['Eintracht Frankfurt'],
+JUV:['Juventus'],MIL:['AC Milan','Milan'],INT:['Inter','Internazionale'],ROM:['AS Roma','Roma'],NAP:['Napoli'],
+MUN:['Man Utd','Manchester United'],LIV:['Liverpool'],ARS:['Arsenal'],CHE:['Chelsea'],MCI:['Man City','Manchester City'],TOT:['Tottenham Hotspur','Spurs'],
+SLB:['Benfica'],FCP:['FC Porto','Porto'],SCP:['Sporting CP','Sporting']};
+const EKEY='escudos_espn_v1';
+try{for(const k of ['escudos_v2','riskfut-badges-v1'])localStorage.removeItem(k)}catch(e){}
+let BMAP={},bTime=0;
+try{const s=JSON.parse(localStorage.getItem(EKEY)||'null');if(s&&s.map&&typeof s.map==='object'){for(const k in s.map)if(typeof s.map[k]==='string'&&/^https:\/\//.test(s.map[k]))BMAP[k]=s.map[k];bTime=+s.t||0}}catch(e){BMAP={};bTime=0}
+const saveB=()=>{try{localStorage.setItem(EKEY,JSON.stringify({t:bTime,map:BMAP}))}catch(e){}};
+const BAD={};
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
-function badgeUrl(c){const e=BC[c.code];return e&&e.u&&BOK[e.u]===true?e.u:null}
-function crestBox(c){const u=badgeUrl(c);return u?`<img class="bd" src="${esc(u)}" alt="" loading="lazy" decoding="async">`:crestSvg(c)}
-function preload(code){
-  const e=BC[code];if(!e||!e.u||BOK[e.u]!==undefined)return;
-  const u=e.u;BOK[u]='wait';
-  const im=new Image();
-  im.onload=()=>{BOK[u]=true;refreshBadges()};
-  im.onerror=()=>{BOK[u]=false;BFAIL[code]=1;if(BC[code]&&BC[code].u===u){delete BC[code];saveBC()}};
-  im.src=u;
-}
+const alias=s=>{const n=norm(s);return ESPN_ALIAS[n]||n};
+function badgeUrl(c){const u=BMAP[c.code];return u&&!BAD[u]?u:null}
+function crestBox(c){const u=badgeUrl(c);return u?`<img class="bd" src="${esc(u)}" alt="" data-code="${c.code}" decoding="async">`:crestSvg(c)}
+/* Solo si la imagen falla (onerror) se cambia por el escudo SVG de respaldo */
+document.addEventListener('error',e=>{
+  const el=e.target;if(!el||!el.getAttribute)return;
+  const u=el.getAttribute('data-bu')||(el.classList&&el.classList.contains('bd')?el.getAttribute('src'):null);
+  if(!u)return;
+  BAD[u]=1;
+  if(el.tagName==='IMG'){
+    const c=ALL.find(x=>x.code===el.getAttribute('data-code'));
+    if(c){const w=document.createElement('span');w.innerHTML=crestSvg(c);if(w.firstChild)el.replaceWith(w.firstChild)}
+  }else refreshBadges();
+},true);
 let rbT;
-function refreshBadges(){clearTimeout(rbT);rbT=setTimeout(()=>{if(!G)return;panel();if(zk&&!anim)drawCrests()},120)}
-function needs(code){if(BFAIL[code])return false;const e=BC[code];return !e||!e.u||Date.now()-e.t>30*DAY}
-const BQ=[],MAXC=3;let bActive=0,bPaused=false;
-function wantBadges(codes,front){
-  const add=[];
-  for(const code of codes){
-    if(!needs(code)){preload(code);continue}
-    const i=BQ.indexOf(code);if(i>=0)BQ.splice(i,1);
-    add.push(code);
-  }
-  if(front)BQ.unshift(...add);else BQ.push(...add);
-  pumpBadges();
+function refreshBadges(){clearTimeout(rbT);rbT=setTimeout(()=>{if(!G)return;panel();if(zk&&!anim)drawCrests();if(!$('#quiz').hidden&&G.q){lastQ=null;quiz()}},120)}
+function extractTeams(j){
+  const lg=j&&Array.isArray(j.sports)&&j.sports[0]&&Array.isArray(j.sports[0].leagues)&&j.sports[0].leagues[0];
+  const items=lg&&Array.isArray(lg.teams)?lg.teams:[];
+  return items.map(it=>it&&it.team).filter(Boolean).map(t=>({
+    names:[t.displayName,t.shortDisplayName,t.name,t.location].filter(Boolean).map(alias),
+    abbr:String(t.abbreviation||'').toUpperCase(),
+    logo:(Array.isArray(t.logos)&&t.logos[0]&&t.logos[0].href)||''
+  })).filter(t=>/^https:\/\//.test(t.logo));
 }
-function pumpBadges(){
-  while(!bPaused&&bActive<MAXC&&BQ.length){
-    const code=BQ.shift();bActive++;
-    fetchBadge(code)
-      .catch(e=>{if(e&&e.message==='rate'){BQ.push(code);if(!bPaused){bPaused=true;setTimeout(()=>{bPaused=false;pumpBadges()},8000)}}else BFAIL[code]=1})
-      .finally(()=>{bActive--;setTimeout(pumpBadges,200)});
+function matchClub(c,pool){
+  const want=(CLUB_NAMES[c.code]||[c.name]).map(alias);
+  let best=null,bs=0;
+  for(const t of pool){
+    let s=0;
+    for(const w of want)for(const n of t.names){
+      if(n===w)s=Math.max(s,10);
+      else if((' '+n+' ').includes(' '+w+' ')||(' '+w+' ').includes(' '+n+' '))s=Math.max(s,5);
+    }
+    if(s&&t.abbr===c.code)s+=2;
+    if(s>bs){bs=s;best=t}
   }
+  return bs>=5?best:null;
 }
-async function fetchBadge(code){
-  const club=ALL.find(c=>c.code===code);if(!club)return;
-  const country=API_COUNTRY[club.k];
-  for(const q of API_Q[code]||[club.name]){
-    const r=await fetch('https://www.thesportsdb.com/api/v1/json/3/searchteams.php?t='+encodeURIComponent(q));
-    if(r.status===429)throw new Error('rate');
-    if(!r.ok)throw new Error('http');
-    const j=await r.json();
-    const teams=(j&&Array.isArray(j.teams)?j.teams:[]).filter(t=>t&&t.strSport==='Soccer'&&t.strCountry===country&&!/women|femen|fem\b|\bu-?\d{2}\b|\bsub-?\d{2}\b|\bb\b|\bii\b|reserv/i.test(t.strTeam||'')&&(t.strGender||'Male')!=='Female');
-    if(!teams.length)continue;
-    const nq=norm(q),score=t=>{const nt=norm(t.strTeam),alt=norm(t.strTeamAlternate);let s=0;if(nt===nq)s+=5;else if(nt.includes(nq)||nq.includes(nt))s+=3;if(alt.includes(nq))s+=1;if(t.strBadge||t.strTeamBadge)s+=1;return s};
-    teams.sort((a,b)=>score(b)-score(a));
-    const team=teams[0];
-    let u=team.strBadge||team.strTeamBadge||'';
-    if(u){u=u.replace(/^http:\/\//,'https://');BC[code]={u,t:Date.now()};saveBC();preload(code);return}
-  }
-  BFAIL[code]=1;
+let espnP=null;
+function loadEspn(force){
+  if(espnP)return espnP;
+  const fresh=bTime&&Date.now()-bTime<7*DAY&&Object.keys(BMAP).length>=Math.floor(ALL.length*.6);
+  if(fresh&&!force)return Promise.resolve();
+  const leagues=[...new Set(Object.values(ESPN_LEAGUES).flat())];
+  espnP=Promise.allSettled(leagues.map(l=>
+    fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${l}/teams?limit=100`)
+      .then(r=>{if(!r.ok)throw new Error('http '+r.status);return r.json()})
+      .then(j=>({l,teams:extractTeams(j)}))
+  )).then(res=>{
+    const byLeague={};let ok=0;
+    for(const r of res)if(r.status==='fulfilled'){byLeague[r.value.l]=r.value.teams;ok++}
+    if(!ok)return;
+    const map={...BMAP};
+    for(const c of ALL){
+      const pool=(ESPN_LEAGUES[c.k]||[]).flatMap(l=>byLeague[l]||[]);
+      const m=matchClub(c,pool);
+      if(m)map[c.code]=m.logo;
+    }
+    BMAP=map;bTime=Date.now();saveB();refreshBadges();
+  }).catch(e=>console.warn('ESPN',e)).finally(()=>{espnP=null});
+  return espnP;
 }
-for(const code in BC)preload(code);
+function wantBadges(){loadEspn()}
+loadEspn();
 
 /* ===== Estado del juego (motor compartido) ===== */
 let G=null,mode=null;
@@ -659,7 +688,7 @@ function drawCrests(){
   for(const o of cs){
     const c=o.c,ow=ownerOf(c.i),[ax,ay]=c.xy;
     h+=`<line class="lnk" x1="${ax}" y1="${ay}" x2="${o.x}" y2="${o.y}"/><circle class="pin" cx="${ax}" cy="${ay}" r="${r*.12}"/>`;
-    h+=`<g class="cr" data-i="${c.i}" tabindex="0" role="button" aria-label="${esc(c.name)}"><circle class="ring" cx="${o.x}" cy="${o.y}" r="${r*1.08}" fill="${ow>=0?COLORS[ow]:'rgba(6,10,20,.75)'}" stroke="${ow>=0?'#fff':'#9be3ff'}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${badgeUrl(c)?`<image href="${esc(badgeUrl(c))}" x="${o.x-r*.8}" y="${o.y-r*.8}" width="${r*1.6}" height="${r*1.6}" preserveAspectRatio="xMidYMid meet"/>`:`<svg x="${o.x-r*.78}" y="${o.y-r*.94}" width="${r*1.56}" height="${r*1.87}" viewBox="0 0 60 72">${crest(c)}</svg>`}</g>`;
+    h+=`<g class="cr" data-i="${c.i}" tabindex="0" role="button" aria-label="${esc(c.name)}"><circle class="ring" cx="${o.x}" cy="${o.y}" r="${r*1.08}" fill="${ow>=0?COLORS[ow]:'rgba(6,10,20,.75)'}" stroke="${ow>=0?'#fff':'#9be3ff'}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${badgeUrl(c)?`<image href="${esc(badgeUrl(c))}" data-bu="${esc(badgeUrl(c))}" x="${o.x-r*.8}" y="${o.y-r*.8}" width="${r*1.6}" height="${r*1.6}" preserveAspectRatio="xMidYMid meet"/>`:`<svg x="${o.x-r*.78}" y="${o.y-r*.94}" width="${r*1.56}" height="${r*1.87}" viewBox="0 0 60 72">${crest(c)}</svg>`}</g>`;
   }
   $('#crests').innerHTML=h;
 }
